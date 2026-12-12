@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: file:; font-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; object-src 'none'; base-uri 'none'"><meta name="description" content="Автономная лекция на 14 слайдов, 25:00"><title>Лекция 3. Онтология, эпистемология, этика и эстетика</title>
-<style>@font-face {
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Третья лекция · Курс философии</title><style>/* Rubik subsets extracted from the existing course deck. */
+@font-face {
   font-family: 'Rubik';
   font-style: normal;
   font-weight: 400 900;
@@ -18,525 +18,468 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
-:root{color-scheme:light;--ink:#191718;--paper:#fff8ee;--orange:#ff8153;font-family:Rubik,system-ui,sans-serif;color:var(--ink);background:var(--paper)}
-*{box-sizing:border-box} [hidden]{display:none!important} body{margin:0;block-size:100vh;block-size:100dvh;display:grid;grid-template-rows:minmax(0,1fr) auto;overflow:hidden}
-a{color:inherit} :focus-visible{outline:3px solid currentColor;outline-offset:4px} button{font:inherit;color:inherit}
-.deck{min-inline-size:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:thin;scrollbar-color:#8a786c var(--paper)}
-.deck:focus-visible{outline-offset:-5px}.slide{flex:none;inline-size:100%;block-size:100%;scroll-snap-align:start;overflow-y:auto;background:var(--bg);--panel:var(--alt);--chip:#191718;--chiptext:white}.slide:focus-visible{outline-offset:-6px}
-.orange{--bg:#ff8153;--alt:#fff1d8}.cream{--bg:#fff8ee;--alt:#ffcb40}.violet{--bg:#e0dcff;--alt:#ff8153}.yellow{--bg:#ffdc70;--alt:#fff8ee}.mint{--bg:#c5efd1;--alt:#fff5df}
-.frame{max-inline-size:1550px;min-block-size:100%;margin:auto;display:grid;grid-template-rows:auto 1fr auto;gap:clamp(15px,3vh,30px);padding:clamp(20px,4.6vh,54px) clamp(22px,5vw,85px) clamp(14px,2.4vh,24px)}
-.eyebrow{justify-self:start;border:1.5px solid currentColor;border-radius:99px;padding:.44em .85em;font-size:clamp(.73rem,1.1vw,.91rem);font-weight:650;letter-spacing:.075em;text-transform:uppercase}
-.stage{display:grid;align-items:center;gap:clamp(20px,4vw,72px);grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr)}
-.copy{min-inline-size:0;max-inline-size:100%;position:relative;z-index:1;font-size:clamp(1.14rem,2.1vw,2.04rem);line-height:1.23;overflow-wrap:break-word}.copy>:first-child{margin-block-start:0}.copy>:last-child{margin-block-end:0}
-.copy h1,.copy h2,.copy h3{line-height:1.015;letter-spacing:-.051em;font-weight:800;margin:0 0 .32em;text-wrap:balance}.copy h1,.copy h2{font-size:clamp(2.18rem,5.35vw,5.45rem)}.copy h3{font-size:clamp(1.3rem,3.1vw,2.8rem)}
-.cover .copy :is(h1,h2){font-size:clamp(2.12rem,4.15vw,5.15rem);font-weight:900}.copy p,.copy blockquote,.copy ul,.copy ol{margin:.48em 0}.copy :is(ul,ol){padding-inline-start:1.15em}.copy li+li{margin-block-start:.2em}.copy blockquote{border-inline-start:.2em solid;padding-inline-start:.65em}.copy small{font-size:.63em}.copy em{font-style:normal;font-weight:700}.copy mark{background:var(--alt);color:inherit;padding:0 .12em;box-decoration-break:clone}.copy strong{font-weight:750}
-.art{min-inline-size:0;min-block-size:0;position:relative;display:grid;place-items:center;isolation:isolate;padding:clamp(8px,2vw,26px);border:2px solid var(--ink);background:var(--panel);border-radius:16px 44px 18px 34px;box-shadow:6px 7px 0 var(--ink);rotate:2deg}.art>*{rotate:-2deg}.art .drawn{display:grid;place-items:center;width:100%;text-align:center}.drawn svg,.drawn img{display:block;max-inline-size:100%;max-block-size:min(48vh,520px)}.drawn svg{inline-size:100%;block-size:auto}.drawn figure{margin:0}.left .art{grid-column:1;grid-row:1;border-radius:38px 17px 36px 15px;rotate:-2deg}.left .art>*{rotate:2deg}.left .copy{grid-column:2;grid-row:1}.left .stage{grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr)}
-.cover .art{background:#ffcc40;border-radius:48% 44% 40% 51%;box-shadow:9px 9px 0 var(--ink)}
-.stack .stage{grid-template-columns:1fr;align-content:center;gap:clamp(16px,3vh,30px)}.stack .copy{max-width:1000px}.stack .art{justify-self:end;width:min(100%,650px);rotate:-1deg;min-height:0}.stack .art>*{rotate:1deg}.stack .drawn :is(svg,img){max-height:28vh}.stack .copy :is(h1,h2){font-size:clamp(2.18rem,4.8vw,5.1rem)}
-.no-art .stage{grid-template-columns:1fr}.no-art .copy{grid-column:1;max-width:1100px}.no-art.left .copy{justify-self:end;max-width:900px}
-.plain-nav{display:flex;gap:8px}.plain-nav a{border:1px solid;border-radius:50%;text-decoration:none;display:grid;place-items:center;min-inline-size:36px;min-block-size:36px}.folio{display:flex;gap:12px;align-items:baseline;justify-content:space-between;flex-wrap:wrap}.stamp{font-weight:750;font-size:.88rem;letter-spacing:.07em;font-variant-numeric:tabular-nums}.stamp span{opacity:.62}.inline-notes{margin-inline-start:auto;font-size:.86rem;max-width:min(100%,740px)}.inline-notes summary{cursor:pointer;text-align:end}.note-text{line-height:1.52;overflow-wrap:anywhere}.inline-notes .note-text{padding:.1em 1em;background:var(--paper);border:1px solid;border-radius:12px;margin-block-start:.45em}
-.chrome{background:var(--paper);border-top:2px solid var(--ink);min-width:0;padding:7px clamp(10px,3vw,42px) max(7px,env(safe-area-inset-bottom));display:flex;gap:8px 14px;justify-content:space-between;align-items:center}.chapters,.controls,.present-controls{display:flex;align-items:center;gap:6px;min-width:0}.chapters a,.controls :is(a,button),.present-controls button{display:grid;place-items:center;white-space:nowrap;text-decoration:none;border:1.5px solid var(--ink);background:transparent;border-radius:100px;min-height:40px;min-width:40px;padding:.28rem .65rem;font-size:.82rem;font-weight:650;cursor:pointer}.chapters a[aria-current],.controls a:hover,.present-controls button:hover{background:var(--ink);color:white}.chapters a:focus-visible,.controls a:focus-visible,.present-controls button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}.controls a[aria-disabled="true"]{opacity:.48}.controls output{min-width:3.55em;text-align:center;white-space:nowrap;font-size:.82rem;font-variant-numeric:tabular-nums}.controls [data-step]{font-size:1.13rem}.chapters .short{display:none}.meter{height:4px;background:#dfd0c0;grid-column:1/-1}.meter i{display:block;background:var(--ink);height:100%;width:var(--progress,7.1429%);transition:width 180ms ease}.bar{min-width:0}.skip{position:fixed;top:8px;left:12px;z-index:5;background:var(--paper);padding:.55rem;transform:translateY(-200%)}.skip:focus{transform:none}
-.present{display:none}.present-mode body{display:block;overflow:auto}.present-mode :is(.deck,.bar,.skip){display:none}.present-mode .present{display:block;padding:clamp(16px,5vw,48px);max-width:850px;margin:auto}.present h1{font-size:clamp(1.5rem,4.5vw,3rem);line-height:1.1}.present .note-text{font-size:1.13rem}.present .next-title{border-top:1px solid;padding-top:1em;color:#514238}.present-controls{justify-content:space-between;border-bottom:2px solid;padding-bottom:.75rem}.popup-fallback{color:#514238}
-@media (prefers-reduced-motion:no-preference){.slide.is-active .art{animation:settle 260ms cubic-bezier(.19,1,.36,1) both}@keyframes settle{from{transform:translateY(7px) scale(.985)}to{transform:none}}}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-@media (max-width:900px){.frame{padding:clamp(14px,3.4vh,28px) clamp(18px,5vw,36px) 12px;gap:14px}.stage,.left .stage{grid-template-columns:1fr;align-content:center;gap:15px}.left .copy,.left .art{grid-column:1;grid-row:auto}.copy,.no-art.left .copy{justify-self:stretch}.copy{font-size:clamp(1.1rem,4.4vw,1.45rem)}.copy :is(h1,h2),.stack .copy :is(h1,h2){font-size:clamp(2rem,9vw,3.7rem)}.cover .copy :is(h1,h2){font-size:clamp(1.94rem,7.2vw,4rem)}.art,.stack .art{width:min(92%,400px);justify-self:center;padding:7px}.drawn :is(svg,img),.stack .drawn :is(svg,img){max-height:min(29vh,290px)}.chapters .wide{display:none}.chapters .short{display:inline}.chrome{gap:5px}.chapters,.controls{gap:4px}.chapters a,.controls :is(a,button){min-width:36px;min-height:42px;padding:.24rem .37rem;font-size:.78rem}.controls output{min-width:2.7em}.inline-notes{font-size:.79rem}}
-@media (max-width:410px){.chrome{flex-wrap:wrap}.controls{margin-left:auto}}
+:root{color-scheme:light;--ink:#242c28;--muted:#565c4e;--paper:#fffaf0;--line:#ded3bf;--accent:#8b3b28;--moss:#334e42;font-family:Rubik,system-ui,sans-serif;background:#ebe0ca;color:var(--ink)}
+*,*::before,*::after{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;min-width:0;background:radial-gradient(ellipse at 100% 5%,#f8ecd9 0%,transparent 54%),linear-gradient(125deg,#f4e9d4,#ebe1cc 64%,#d6d8bf);min-height:100vh}a{color:inherit}button,summary{cursor:pointer}button{font:inherit;color:inherit}a:focus-visible,button:focus-visible,summary:focus-visible,h2:focus-visible{outline:3px solid var(--accent);outline-offset:3px}button:disabled{cursor:default;opacity:.45}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.masthead,.shell{width:min(92rem,100%);margin-inline:auto;padding-inline:clamp(.75rem,3vw,3.5rem)}.masthead{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.2rem 1rem;padding-block:1rem;border-bottom:1px solid var(--line)}.return{font-size:.88rem;text-underline-offset:.2em}.series,.nav-label{font-size:.71rem;letter-spacing:.12em;text-transform:uppercase;margin:0;font-weight:600;color:var(--moss)}.series span{color:var(--accent)}.shell{padding-bottom:1.5rem}.chapters{padding-block:.85rem;display:flex;align-items:baseline;gap:.5rem 1rem;flex-wrap:wrap}.chapters ol{display:flex;flex-wrap:wrap;gap:.35rem .5rem;list-style:none;margin:0;padding:0;min-width:0}.chapters a{display:block;font-size:.84rem;text-decoration:none;padding:.35rem .65rem;overflow-wrap:anywhere;border:1px solid var(--line);border-radius:1rem}.chapters a:hover,.chapters a[aria-current]{background:var(--moss);color:white;border-color:var(--moss)}
+.slide{margin-block:0 1.25rem;border:1px solid var(--line);border-radius:1.2rem;overflow:hidden;background:var(--paper);box-shadow:0 .55rem 1.75rem #40322413;scroll-margin-top:1rem}.slide:target{border-color:#ab8069}.slide-body{position:relative;isolation:isolate;padding:clamp(1.1rem,3.5vw,3.5rem);min-height:clamp(23rem,58vh,46rem);display:grid;align-content:center;gap:clamp(1rem,2.4vw,2.4rem)}.slide-body::before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(ellipse at 95% 100%,#d8e1cf 0%,transparent 48%),repeating-linear-gradient(125deg,transparent 0 34px,#99745c12 34px 35px);mask-image:linear-gradient(105deg,transparent 24%,#000)}.slide-header,.copy,.visual{min-width:0}.eyebrow{color:var(--accent);font-size:.78rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;margin:0 0 .7rem;overflow-wrap:anywhere}.eyebrow span{display:inline-block;margin-right:.4em;font-variant-numeric:tabular-nums;color:var(--moss)}h2{font:600 clamp(2.15rem,5.3vw,5.6rem)/.99 Georgia,'Times New Roman',serif;margin:0;max-width:23ch;overflow-wrap:anywhere;text-wrap:balance;hyphens:auto}.copy{max-width:55rem;color:var(--ink);font-size:clamp(1rem,1.6vw,1.3rem);line-height:1.52;overflow-wrap:anywhere}.copy:empty{display:none}.lead{margin:0;white-space:pre-wrap}.points{margin:.8em 0 0;padding-left:1.25em}.points li+li{margin-top:.4em}.points li::marker{color:var(--accent)}.visual{margin:0;min-height:0;display:grid;place-items:center;border-radius:.85rem;border:1px solid #ad967244;background:radial-gradient(ellipse,#fff8e9,#e6dcc2)}.visual img{width:100%;height:auto;max-height:min(62vh,42rem);display:block;object-fit:contain}.layout-text:not(.has-visual) .slide-body{align-content:center}.layout-text.has-visual .visual{grid-row:3}.layout-text.has-visual .copy:empty+.visual{grid-row:auto}
+.slide-foot{display:grid;gap:.5rem;padding:.75rem clamp(1rem,3vw,3rem);background:#f1e8d8;border-top:1px solid var(--line);font-size:.87rem}.notes summary{width:fit-content;font-weight:600;color:var(--moss);padding-block:.25rem}.script{white-space:pre-wrap;overflow-wrap:anywhere;max-width:75ch;line-height:1.6;padding-block:.6rem}.static-nav{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}.static-nav span,#counter{font-variant-numeric:tabular-nums;color:var(--muted)}.enhanced .static-nav{display:none}.toolbar{display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}.toolbar button{min-height:2.65rem;min-width:2.65rem;padding:.35rem .65rem;background:var(--paper);border:1px solid #b7a88e;border-radius:.55rem;font-weight:600}.toolbar button:hover:not(:disabled){border-color:var(--moss);background:#e3e8d9}.toolbar #presenter{margin-inline-start:auto;font-size:.84rem}#counter{min-width:3.6rem;text-align:center;font-size:.86rem}
+@media(min-width:52rem){.layout-diagram .slide-body{grid-template-columns:minmax(0,2fr) minmax(0,3fr);grid-template-rows:minmax(0,1fr) minmax(0,1fr)}.layout-diagram .slide-header{grid-column:1;grid-row:1;align-self:end}.layout-diagram .copy{grid-column:1;grid-row:2;align-self:start}.layout-diagram .visual{grid-column:2;grid-row:1/3;align-self:stretch}.layout-diagram h2{font-size:clamp(2.5rem,4.3vw,4.8rem)}}
+@media(max-width:40rem){.slide-body{min-height:0}.slide{border-radius:.85rem}.visual img{max-height:44vh}.toolbar #presenter{margin-inline-start:0}}
+@media(prefers-reduced-motion:no-preference){.enhanced .slide:not([hidden]) .slide-body{animation:arrive 160ms ease-out}@keyframes arrive{from{opacity:.76}to{opacity:1}}}
+@media print{.masthead,.chapters,.toolbar,.static-nav{display:none!important}.slide[hidden]{display:block!important}.slide{box-shadow:none;break-after:page}.slide-body{min-height:0}body{background:white}}
+</style></head>
+<body><header class="masthead"><a class="return" href="../index.html">← К программе</a><p class="series">Курс философии <span> / 03</span></p></header>
+<div class="shell">
+  <nav class="chapters" aria-label="Главы лекции"><p class="nav-label">Главы лекции</p><ol><li><a href="#s1">Вход</a></li><li><a href="#s2">Этика</a></li><li><a href="#s6">Эстетика</a></li><li><a href="#s9">Логика</a></li><li><a href="#s12">Эпистемология</a></li><li><a href="#s15">Метафизика</a></li><li><a href="#s20">Два основания</a></li><li><a href="#s30">Дальше</a></li></ol></nav>
+  <h1 class="sr-only">Третья лекция</h1>
+  <main id="deck"><article id="s1" class="slide layout-diagram has-visual" aria-labelledby="title-1">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>01</span> Вход</p>
+      <h2 id="title-1" tabindex="-1">Обзор от ИИ</h2></header>
+    <figure class="visual"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMjAiIGhlaWdodD0iMjQ2IiB2aWV3Qm94PSIwIDAgMzIwIDI0NiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIGRlc2MiIHhtbDpsYW5nPSJydSI+CiAgPHRpdGxlIGlkPSJ0aXRsZSI+0J7QsdC30L7RgCDQvtGCINCY0Jgg4oCUINGA0LXQutC+0L3RgdGC0YDRg9C60YbQuNGPINGE0YDQsNCz0LzQtdC90YLQsDwvdGl0bGU+CiAgPGRlc2MgaWQ9ImRlc2MiPtCS0L7RgiDQutGA0LDRgtC60L4sINGH0LXQvCDQt9Cw0L3QuNC80LDQtdGC0YHRjyDQutCw0LbQtNGL0Lkg0LjQtyDQvdC40YU6INCc0LXRgtCw0YTQuNC30LjQutCwICjQvtC90YLQvtC70L7Qs9C40Y8pLCDQrdC/0LjRgdGC0LXQvNC+0LvQvtCz0LjRjyAo0LPQvdC+0YHQtdC+0LvQvtCz0LjRjyksINCb0L7Qs9C40LrQsCwg0K3RgtC40LrQsCwg0K3RgdGC0LXRgtC40LrQsC48L2Rlc2M+CiAgPHJlY3Qgd2lkdGg9IjMyMCIgaGVpZ2h0PSIyNDYiIHJ4PSIxMiIgZmlsbD0iIzIwMjEyNCIvPgogIDxwYXRoIGZpbGw9IiNhOGM3ZmEiIGQ9Ik0yMyAxMmMwIDUuNiAzLjQgOSA5IDktNS42IDAtOSAzLjQtOSA5IDAtNS42LTMuNC05LTktOSA1LjYgMCA5LTMuNCA5LTl6Ii8+CiAgPGcgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPgogICAgPHRleHQgeD0iMzkiIHk9IjI3IiBmaWxsPSIjYThjN2ZhIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIj7QntCx0LfQvtGAINC+0YIg0JjQmDwvdGV4dD4KICAgIDx0ZXh0IHg9IjE1IiB5PSI1MiIgZmlsbD0iI2U4ZWFlZCIgZm9udC1zaXplPSIxNiI+PHRzcGFuIHg9IjE1Ij7QktC+0YIg0LrRgNCw0YLQutC+LCDRh9C10Lwg0LfQsNC90LjQvNCw0LXRgtGB0Y88L3RzcGFuPiA8dHNwYW4geD0iMTUiIGR5PSIyMCI+0LrQsNC20LTRi9C5INC40Lcg0L3QuNGFOjwvdHNwYW4+PC90ZXh0PgogICAgPGcgZmlsbD0iI2U4ZWFlZCIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCI+CiAgICAgIDxjaXJjbGUgY3g9IjIwIiBjeT0iOTgiIHI9IjIuMiIvPjx0ZXh0IHg9IjMxIiB5PSIxMDUiPtCc0LXRgtCw0YTQuNC30LjQutCwICjQvtC90YLQvtC70L7Qs9C40Y8pPC90ZXh0PgogICAgICA8Y2lyY2xlIGN4PSIyMCIgY3k9IjEyNSIgcj0iMi4yIi8+PHRleHQgeD0iMzEiIHk9IjEzMiIgZm9udC1zaXplPSIxOCI+0K3Qv9C40YHRgtC10LzQvtC70L7Qs9C40Y8gKNCz0L3QvtGB0LXQvtC70L7Qs9C40Y8pPC90ZXh0PgogICAgICA8Y2lyY2xlIGN4PSIyMCIgY3k9IjE1MiIgcj0iMi4yIi8+PHRleHQgeD0iMzEiIHk9IjE1OSI+0JvQvtCz0LjQutCwPC90ZXh0PgogICAgICA8Y2lyY2xlIGN4PSIyMCIgY3k9IjE3OSIgcj0iMi4yIi8+PHRleHQgeD0iMzEiIHk9IjE4NiI+0K3RgtC40LrQsDwvdGV4dD4KICAgICAgPGNpcmNsZSBjeD0iMjAiIGN5PSIyMDYiIHI9IjIuMiIvPjx0ZXh0IHg9IjMxIiB5PSIyMTMiPtCt0YHRgtC10YLQuNC60LA8L3RleHQ+CiAgICA8L2c+CiAgICA8dGV4dCB4PSIzMDUiIHk9IjIzMyIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iI2JkYzFjNiIgZm9udC1zaXplPSIxMiI+0KDQtdC60L7QvdGB0YLRgNGD0LrRhtC40Y8g0YTRgNCw0LPQvNC10L3RgtCwPC90ZXh0PgogIDwvZz4KPC9zdmc+Cg==" alt="" decoding="async"></figure>
+    <div class="copy"><p class="lead">Знакомый список для ориентира, а не авторитетная классификация.</p><ul class="points"><li>Метафизика (онтология)</li><li>Эпистемология (гносеология)</li><li>Логика</li><li>Этика</li><li>Эстетика</li></ul></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">[На экране — короткий скриншот с пятью разделами.]
 
-body{grid-template-rows:auto minmax(0,1fr) auto}
-.course-return{padding:.4rem clamp(18px,5vw,64px);font:500 .84rem/1.4 system-ui,sans-serif}
-.course-return a{text-underline-offset:.16em}
-.present-mode .course-return{display:none}
-@media print{.course-return{display:none}}
-</style><style id="course-photo-css">
-.slide .art.photo-scene{width:100%;padding:0;border:0;border-radius:0;background:none;box-shadow:none;rotate:none}
-.slide .art.photo-scene>*{rotate:none}
-.photo-field{position:relative;isolation:isolate;display:grid;inline-size:100%;min-inline-size:0;justify-items:stretch;align-items:end;--shelf:clamp(75px,18vh,176px);grid-template-rows:var(--shelf) auto}
-.photo-field--foot{grid-template-rows:auto var(--shelf)}
-.photo-field--wing{grid-template-columns:minmax(0,1fr) 27%;grid-template-rows:auto;align-items:center}
-.photo-field--wing .course-photo-original{grid-column:1;grid-row:1}
-.course-photo-original{position:relative;z-index:2;grid-row:2}
-.photo-field--foot .course-photo-original{grid-row:1}
-.photo-field .drawn svg{max-block-size:min(35vh,370px);overflow:visible}
-.photo-field--wing .drawn svg{max-block-size:min(28vh,285px)}
-.photo-field--stars{--shelf:clamp(100px,23vh,220px)}
-@media(max-width:900px){#s14 .photo-field--stars .photo-layer::before{inset-inline:-2%}}
-.photo-field--stars .course-photo-original{width:91%;justify-self:center}
-.photo-field--stars .drawn svg{max-block-size:29vh}
-.photo-layer{position:absolute;z-index:1;inset-inline-start:calc((100% - var(--w)) * var(--a));inline-size:var(--w);block-size:calc(var(--shelf) + 25px);inset-block-start:0;filter:drop-shadow(2px 4px 0 color-mix(in srgb,var(--paint) 90%,transparent))}
-.photo-field--foot .photo-layer{inset-block-start:auto;inset-block-end:0}
-.photo-field--wing .photo-layer{inset-block-start:50%;transform:translateY(-50%);block-size:88%}
-.photo-layer::before{content:"";position:absolute;inset:10% -4% -1%;background:var(--paint);border-radius:55% 44% 39% 56% / 51% 57% 44% 44%;transform:rotate(-7deg)}
-.photo-layer img{display:block;position:relative;inline-size:100%;block-size:100%;object-fit:cover;object-position:center var(--crop,52%);clip-path:polygon(0% 38%,5% 22%,14% 11%,29% 4%,45% 2%,61% 4%,76% 1%,89% 10%,97% 25%,100% 44%,97% 62%,91% 79%,81% 89%,67% 96%,50% 100%,32% 98%,19% 89%,9% 75%,3% 59%);border-radius:52% 46% 45% 51% / 50% 46% 49% 48%}
-.photo-field--light .photo-layer img{clip-path:polygon(1% 18%,37% 5%,83% 0,98% 15%,100% 62%,90% 84%,55% 99%,10% 91%,0 67%);border-radius:25% 55% 21% 39% / 30% 38% 47% 59%}
-.photo-scribble{position:absolute;z-index:3;pointer-events:none;inset-inline-start:calc((100% - var(--w)) * var(--a) - 1%);inline-size:calc(var(--w) + 2%);block-size:calc(var(--shelf) + 19px);inset-block-start:1px;overflow:visible;color:var(--pencil)}
-.photo-field--foot .photo-scribble{inset-block-start:auto;inset-block-end:0}
-.photo-field--wing .photo-scribble{inset-block-start:6%;block-size:88%}
-.photo-field--head .photo-scribble{clip-path:inset(-25px -25px 19px -25px)}
-.photo-field--foot .photo-scribble{clip-path:inset(24px -25px -10px -25px)}
-.photo-field--wing .photo-scribble{clip-path:inset(-15px -15px -15px 23%)}
-.photo-scribble path{fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke;paint-order:stroke;filter:drop-shadow(0 0 1px var(--paint))}
-.photo-scribble path+path{stroke:var(--paint);stroke-width:2.5}
-@media(max-width:900px){.slide .art.photo-scene{width:min(100%,460px)}.photo-field{--shelf:clamp(66px,14vh,120px)}.photo-field--stars{--shelf:clamp(95px,18vh,150px)}.photo-field .drawn svg{max-block-size:min(29vh,268px)}.photo-layer,.photo-scribble{max-inline-size:100%}}
-/* Allow tall mobile slides to grow and scroll from the top, not center into overflow. */
-@media(max-width:900px){
-  .slide:has(.photo-scene) .frame{grid-template-rows:auto minmax(min-content,1fr) auto}
-  .slide:has(.photo-scene) .stage{grid-template-columns:minmax(0,1fr);align-content:safe center}
-  .photo-field--wing .course-photo-original{min-inline-size:0}
-  .photo-field .drawn svg{overflow:hidden}
-}
-@media print{.photo-credit{display:none}}
-</style><style id="course-balance-slide-css">
-#s1 .stage{grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);gap:clamp(24px,3vw,56px)}
-#s1 .art{width:100%;padding:0;background:none;border:0;box-shadow:none;rotate:none;color:#32264f}
-#s1 .bb-route{margin:0;padding:0;rotate:none;list-style:none;display:grid;grid-template-columns:1fr 1fr 1.5fr;align-items:center;gap:clamp(12px,1.35vw,24px);width:100%}
-#s1 .bb-route li{position:relative;display:grid;align-content:center;justify-items:center;gap:.5em;min-height:clamp(88px,10vw,160px);padding:10px 4px;text-align:center;border:1px solid #55446f;border-radius:14px;background:#f1edff}
-#s1 .bb-route li:not(:last-child)::after{content:"";position:absolute;inset-inline-start:100%;inset-block-start:50%;width:clamp(12px,1.35vw,24px);border-top:2px solid #55446f}
-#s1 .bb-route li:last-child{min-height:clamp(120px,15vw,220px);border-width:2px;background:#ded1fb}
-#s1 .bb-route span{font-size:clamp(.84rem,1.3vw,1.15rem);font-weight:650}
-#s1 .bb-route strong{font-size:clamp(1rem,1.8vw,1.65rem);line-height:1.08}
-#s1 .bb-route li:last-child strong{font-size:clamp(1.15rem,2.15vw,2.2rem)}
-@media (max-width:900px){
-#s1 .stage{grid-template-columns:minmax(0,1fr);align-content:start;gap:20px}
-#s1 .bb-route{max-width:460px;grid-template-columns:minmax(0,1fr);gap:10px}
-#s1 .bb-route li{min-height:0;justify-items:start;grid-template-columns:7em 1fr;align-items:center;padding:9px 16px;text-align:left}
-#s1 .bb-route li:not(:last-child){margin-inline:12px}
-#s1 .bb-route li:not(:last-child)::after{inset-inline-start:26px;inset-block-start:100%;width:0;height:11px;border-top:0;border-inline-start:2px solid #55446f}
-#s1 .bb-route li:last-child{min-height:0;padding-block:14px;padding-inline-start:27px}
-}
+На экране пять привычных разделов философии. Здесь они стоят в одном списке, а онтология и метафизика даже указаны в одной строке. Мы сначала разберёмся, чем занимается каждый раздел. А потом я вернусь к этому списку и объясню, почему из пяти я бы оставил два основных.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 1"><span>01 / 31</span><a href="#s2">Далее →</a></nav>
+  </footer>
+</article><article id="s2" class="slide layout-diagram has-visual" aria-labelledby="title-2">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>02</span> Этика</p>
+      <h2 id="title-2" tabindex="-1">Обещал помочь. А билеты уже куплены</h2></header>
+    <figure class="visual"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0ODAgMTk2IiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUiPgo8dGl0bGUgaWQ9InRpdGxlIj7QntCx0LXRidCw0L3QuNC1INC/0L7QvNC+0YfRjCDQuNC70Lgg0LrQuNC90L48L3RpdGxlPgo8ZGVmcz4KICAgIDxwYXR0ZXJuIGlkPSJncmFpbiIgd2lkdGg9IjMxIiBoZWlnaHQ9IjEzIiBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIj48cGF0aCBkPSJNMiA0cTkgMyAyMCAwTTEyIDEwcTgtMiAxNyAwIiBmaWxsPSJub25lIiBzdHJva2U9IiM1NDM1MzMiIG9wYWNpdHk9Ii4yNiIgc3Ryb2tlLXdpZHRoPSIuOCIvPjwvcGF0dGVybj4KICAgIDxnIGlkPSJ0aWNrZXQiPjxwYXRoIGQ9Ik0wIDBoNjV2OWE3IDcgMCAwIDAgMCAxNHY5SDB2LTlBNyA3IDAgMCAwIDAgOVoiIGZpbGw9ImN1cnJlbnRDb2xvciIgc3Ryb2tlPSIjMzIyNzNjIiBzdHJva2Utd2lkdGg9IjIuMyIvPjxwYXRoIGQ9Ik00OCA0djI0IiBzdHJva2U9IiMzMjI3M2MiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtZGFzaGFycmF5PSIyIDMiLz48cGF0aCBkPSJtMjIgNiAzIDYgNyAxLTUgNSAxIDctNi0zLTYgMyAxLTctNS01IDctMVoiIGZpbGw9IiNmZmYxZGMiIHN0cm9rZT0iIzMyMjczYyIgc3Ryb2tlLXdpZHRoPSIxLjQiLz48L2c+CiAgPC9kZWZzPjxyZWN0IHdpZHRoPSI0ODAiIGhlaWdodD0iMTk2IiByeD0iMTgiIGZpbGw9IiNmZmY0ZTMiLz48ZyBzdHJva2U9IiMzMjI3M2MiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CiAgICA8cmVjdCB4PSIyNCIgeT0iMjQiIHdpZHRoPSIyMTAiIGhlaWdodD0iMTY4IiByeD0iMTgiIGZpbGw9IiNlMWVkZGEiIHN0cm9rZT0ibm9uZSIvPgogICAgPHJlY3QgeD0iMjQ2IiB5PSIyNCIgd2lkdGg9IjIxMCIgaGVpZ2h0PSIxNjgiIHJ4PSIxOCIgZmlsbD0iI2VhZTBmMyIgc3Ryb2tlPSJub25lIi8+CiAgICA8cGF0aCBkPSJNNDMgMTUwaDE3MU0yNjggMTUwaDE2NCIgZmlsbD0ibm9uZSIgb3BhY2l0eT0iLjI1Ii8+CiAgICA8cGF0aCBkPSJNNTcgMTQ5VjU0aDc3djk1IiBmaWxsPSIjYThjY2I5IiBzdHJva2Utd2lkdGg9IjIuNSIvPgogICAgPHBhdGggZD0iTTY1IDE0OFY2MGw1MSA4djgwWiIgZmlsbD0iI2M5ZGZjOSIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8Y2lyY2xlIGN4PSIxMDYiIGN5PSIxMDYiIHI9IjIuNCIgZmlsbD0iIzMyMjczYyIgc3Ryb2tlPSJub25lIi8+CiAgICA8cGF0aCBkPSJNMTI0IDE0MHYxMG0yMy0xMHYxMCIgc3Ryb2tlLXdpZHRoPSI1Ii8+CiAgICA8cGF0aCBkPSJNMTA5IDE0MHYtMjJhMjUgMjUgMCAwIDEgNTAgMHYyMloiIGZpbGw9IiM3NTRkODMiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgICA8Y2lyY2xlIGN4PSIxMzMiIGN5PSI3NiIgcj0iMTYiIGZpbGw9IiNmMmFjODMiIHN0cm9rZS13aWR0aD0iMi41Ii8+CiAgICA8cGF0aCBkPSJNMTE4IDc1Yy0xLTE5IDIzLTI0IDMxLThsLTExLTItNyA3WiIgZmlsbD0iIzQ0MzM0NSIgc3Ryb2tlLXdpZHRoPSIxLjYiLz4KICAgIDxjaXJjbGUgY3g9IjE0NiIgY3k9IjYwIiByPSI2IiBmaWxsPSIjNDQzMzQ1IiBzdHJva2U9Im5vbmUiLz4KICAgIDxwYXRoIGQ9Ik0xMzEgODBxMyAzIDcgME0xMzggNzJoLjEiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS44Ii8+CiAgICA8cGF0aCBkPSJtMTIyIDEwOCA3IDE2IDI0LTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2YyYWM4MyIgc3Ryb2tlLXdpZHRoPSI2Ii8+CiAgICA8cGF0aCBkPSJNMTQ4IDExN2g0NXYzM2gtNDV6IiBmaWxsPSIjZWNhYzczIiBzdHJva2Utd2lkdGg9IjIuNCIvPgogICAgPHBhdGggZD0iTTE0OSAxMThoNDN2MzFoLTQzeiIgZmlsbD0idXJsKCNncmFpbikiIHN0cm9rZT0ibm9uZSIvPgogICAgPHBhdGggZD0iTTE2NiAxMTdoMTB2MTJoLTEweiIgZmlsbD0iI2ZmZjFkYyIgc3Ryb2tlLXdpZHRoPSIxLjMiLz4KICAgIDxwYXRoIGQ9Ik0xNjEgNTBoMzZhOSA5IDAgMCAxIDkgOXYxNWE5IDkgMCAwIDEtOSA5aC0yM2wtMTIgOHYtOGgtMWE5IDkgMCAwIDEtOS05VjU5YTkgOSAwIDAgMSA5LTlaIiBmaWxsPSIjZmZmNGUzIiBzdHJva2Utd2lkdGg9IjEuOCIvPgogICAgPHBhdGggZD0ibTE2OSA2NiA2IDYgMTMtMTMiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzM5NzE1ZiIgc3Ryb2tlLXdpZHRoPSIzIi8+CiAgICA8cGF0aCBkPSJNMjg3IDU0aDEyM3Y1NUgyODd6IiBmaWxsPSIjZmZmNGUzIiBzdHJva2Utd2lkdGg9IjIuNSIvPgogICAgPHBhdGggZD0ibTI5NyA5OSAzMS0yNyAxOCAxNCAxNy0yMyAzNiAzNloiIGZpbGw9IiNiYWExZDEiIHN0cm9rZT0ibm9uZSIvPgogICAgPGNpcmNsZSBjeD0iMzE0IiBjeT0iNjgiIHI9IjUiIGZpbGw9IiNlNDhhNWUiIHN0cm9rZT0ibm9uZSIvPgogICAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzMwIDExNykgcm90YXRlKC0xNCkiIGNvbG9yPSIjZjJhNzc5Ij48dXNlIGhyZWY9IiN0aWNrZXQiLz48L2c+CiAgICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMTcgMTIxKSByb3RhdGUoOSkiIGNvbG9yPSIjZTdiZmViIj48dXNlIGhyZWY9IiN0aWNrZXQiLz48L2c+CiAgICA8L2c+PHRleHQgeD0iMTI5IiB5PSIxNzgiIGZpbGw9IiMzMjI3M2MiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIxOCIgZm9udC13ZWlnaHQ9IjcwMCI+0J7QsdC10YnQsNC7INC/0L7QvNC+0YfRjDwvdGV4dD48dGV4dCB4PSIzNTEiIHk9IjE3OCIgZmlsbD0iIzMyMjczYyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjE4IiBmb250LXdlaWdodD0iNzAwIj7QkdC40LvQtdGC0Ysg0LIg0LrQuNC90L48L3RleHQ+Cjwvc3ZnPgo=" alt="" decoding="async"></figure>
+    <div class="copy"><p class="lead">Соседка ждёт, что вы поможете перенести коробку. В это же время начинается сеанс.</p><ul class="points"><li>Как здесь следует поступить?</li></ul></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">Этика
+Допустим, вы пообещали соседу помочь вечером. Потом друзья позвали вас в кино. Вы бы лучше пошли с ними, и сосед, может быть, даже не обидится, если вы отмените встречу. Можно ли тогда отменить?</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 2"><a href="#s1">← Назад</a><span>02 / 31</span><a href="#s3">Далее →</a></nav>
+  </footer>
+</article><article id="s3" class="slide layout-text" aria-labelledby="title-3">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>03</span> Этика</p>
+      <h2 id="title-3" tabindex="-1">Хочу, чувствую, должен</h2></header>
+    
+    <div class="copy"><ul class="points"><li>Желание: я хочу в кино.</li><li>Реакция: мне неловко отказаться.</li><li>Обязанность: должен ли я помочь?</li></ul></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">Тут есть несколько вещей, которые легко спутать. Можно спросить, чего вам хочется. Можно прикинуть, как отреагирует сосед. А можно спросить, даёт ли само обещание причину прийти, даже если вам уже не хочется и никто вас не осудит. Вот этот последний вопрос уже этический.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 3"><a href="#s2">← Назад</a><span>03 / 31</span><a href="#s4">Далее →</a></nav>
+  </footer>
+</article><article id="s4" class="slide layout-text" aria-labelledby="title-4">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>04</span> Этика</p>
+      <h2 id="title-4" tabindex="-1">А если помощь нужна сейчас?</h2></header>
+    
+    <div class="copy"><p class="lead">Соседке стало плохо. Сеанс вот-вот начнётся.</p><ul class="points"><li>Меняет ли срочность то, что следует сделать?</li></ul></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">И ответ не обязан быть «обещания надо выполнять всегда». Если по дороге случилось что-то срочное и ваша помощь понадобилась в другом месте, ситуация меняется. Но тогда интересно, почему она меняется. Чем срочная помощь отличается от приглашения в кино? Если мы можем объяснить разницу, у нас появляется основание для решения, кроме «так вышло» или «я так захотел».</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 4"><a href="#s3">← Назад</a><span>04 / 31</span><a href="#s5">Далее →</a></nav>
+  </footer>
+</article><article id="s5" class="slide layout-text" aria-labelledby="title-5">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>05</span> Этика</p>
+      <h2 id="title-5" tabindex="-1">Этика: как следует поступать?</h2></header>
+    
+    <div class="copy"><p class="lead">Этика исследует, что делает поступки правильными или неправильными и чем обоснованы наши обязанности.</p></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">Этика занимается такими вопросами: как поступить, что мы должны друг другу и почему один поступок можно считать правильным, а другой нет.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 5"><a href="#s4">← Назад</a><span>05 / 31</span><a href="#s6">Далее →</a></nav>
+  </footer>
+</article><article id="s6" class="slide layout-diagram has-visual" aria-labelledby="title-6">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>06</span> Эстетика</p>
+      <h2 id="title-6" tabindex="-1">Та же фигура, другое место</h2></header>
+    <figure class="visual"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NzYgMjc4IiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUiPgo8dGl0bGUgaWQ9InRpdGxlIj7QlNCy0LAg0L/Qu9Cw0LrQsNGC0LA6INC+0LTQvdCwINGE0LjQs9GD0YDQsCDQsiDRhtC10L3RgtGA0LUg0Lgg0YMg0LrRgNCw0Y88L3RpdGxlPgo8cmVjdCB3aWR0aD0iNjc2IiBoZWlnaHQ9IjI3OCIgcng9IjIzIiBmaWxsPSIjZmZmNGUzIi8+CjxkZWZzPjxnIGlkPSJwb3N0ZXIiPjxyZWN0IHdpZHRoPSI0ODAiIGhlaWdodD0iMzIwIiBmaWxsPSIjZmZmNGUzIi8+CjxyZWN0IHg9IjI0IiB5PSIyMiIgd2lkdGg9IjQzMiIgaGVpZ2h0PSIyNzYiIHJ4PSIzIiBmaWxsPSIjZjhlOWQ2IiBzdHJva2U9IiMzMjI3M2MiIHN0cm9rZS13aWR0aD0iMiIvPgo8L2c+PGcgaWQ9ImZpZ3VyZSI+CiAgPHBhdGggZD0iTS00OCA1MmgxMDF2N0gtNDh6IiBmaWxsPSIjZDliMWE3IiBzdHJva2U9Im5vbmUiIG9wYWNpdHk9Ii40OCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMyAzKSIvPgogIDxwYXRoIGQ9Ik0tNDcgNTJINDh2OGgtOTV6IiBmaWxsPSIjZDFhNDg3Ii8+CiAgPHBhdGggZD0iTS0yNiAyOHEtOS0xMi01LTI3bDUtMTggMzItNyAxNi0zNCAxMyAzOS0zIDE3cTExIDEyIDExIDI4djI2aC03MnYtOXEwLTggMy0xNVoiIGZpbGw9IiNlZmEwNzUiLz4KICA8cGF0aCBkPSJNLTI3IDUyVjQwcTAtMjMgMjQtMzRjNCAxMyAxOSAxMSAyNiAzMGw1IDE2WiIgZmlsbD0iIzk2NzRhYiIvPgogIDxwYXRoIGQ9Ik0tMjctMTZsLTktMjYgMjYgMTgiIGZpbGw9IiNhOWNiYjgiLz4KICA8cGF0aCBkPSJNLTMxLTJxLTYtMS05IDMgMyA3IDExIDciIGZpbGw9IiNmNWM4YTIiLz4KICA8Y2lyY2xlIGN4PSItMTgiIGN5PSItOCIgcj0iMi44IiBmaWxsPSIjMzIyNzNjIiBzdHJva2U9Im5vbmUiLz4KICA8cGF0aCBkPSJNNi0yNXExMSA0IDE3IDE0TS0yMSAzMXE1LTYgMTEtN20yOSAxNyAyIDUiIGZpbGw9Im5vbmUiIG9wYWNpdHk9Ii41NSIgc3Ryb2tlLXdpZHRoPSIxLjUiLz4KPC9nPjwvZGVmcz4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMCAwKSBzY2FsZSguNjkpIj48dXNlIGhyZWY9IiNwb3N0ZXIiLz48dXNlIGhyZWY9IiNmaWd1cmUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI0MCAxNjApIiBzdHJva2U9IiMzMjI3M2MiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L2c+CjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM0NSAwKSBzY2FsZSguNjkpIj48dXNlIGhyZWY9IiNwb3N0ZXIiLz48dXNlIGhyZWY9IiNmaWd1cmUiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDQwMiAxNjApIiBzdHJva2U9IiMzMjI3M2MiIHN0cm9rZS13aWR0aD0iMi40IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiLz48L2c+Cjx0ZXh0IHg9IjE2NiIgeT0iMjUwIiBmaWxsPSIjMzIyNzNjIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjkiIGZvbnQtd2VpZ2h0PSI3MDAiPtCSINGG0LXQvdGC0YDQtTwvdGV4dD48dGV4dCB4PSI1MTEiIHk9IjI1MCIgZmlsbD0iIzMyMjczYyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI5IiBmb250LXdlaWdodD0iNzAwIj7QoyDQutGA0LDRjzwvdGV4dD4KPC9zdmc+Cg==" alt="" decoding="async"></figure>
+    <div class="copy"><p class="lead">Что меняется в плакате, если сдвинуть фигуру, не меняя её размера?</p></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">Эстетика
+Теперь представьте два плаката. Первый вам больше нравится. Зато второй лучше передаёт тревогу: фигура на нём почти прижата к краю, а остальное пространство пустое.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 6"><a href="#s5">← Назад</a><span>06 / 31</span><a href="#s7">Далее →</a></nav>
+  </footer>
+</article><article id="s7" class="slide layout-text" aria-labelledby="title-7">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>07</span> Эстетика</p>
+      <h2 id="title-7" tabindex="-1">Нравится ≠ передаёт тревогу</h2></header>
+    
+    <div class="copy"><ul class="points"><li>«Мне больше нравится этот плакат» — о моей реакции.</li><li>«Этот плакат лучше передаёт тревогу» — о том, как работает композиция.</li></ul></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">Можно ли сказать: «Мне больше нравится первый, но второй лучше»? Да, если понятно, в чём он лучше. В нашем случае он лучше передаёт тревогу. Это не значит, что он красивее или что вам теперь должен нравиться именно он. Просто вы сравнили плакаты по одному признаку и заметили, как композиция влияет на впечатление.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 7"><a href="#s6">← Назад</a><span>07 / 31</span><a href="#s8">Далее →</a></nav>
+  </footer>
+</article><article id="s8" class="slide layout-text" aria-labelledby="title-8">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>08</span> Эстетика</p>
+      <h2 id="title-8" tabindex="-1">«Красиво» — можно ли это обосновать?</h2></header>
+    
+    <div class="copy"><p class="lead">Можно ли привести основания для своей оценки? О чём спорят те, кто с ней не согласен?</p><ul class="points"><li>Эстетика исследует эстетический опыт и суждения: прекрасное, выразительное и то, как мы их оцениваем.</li></ul></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">А если я скажу: «Второй красивее», — тут уже можно спросить, на что я опираюсь. На то, что заметил в самом плакате? На привычку смотреть на такие работы? На то, какое у меня сегодня настроение? И если вы со мной не согласны, можем ли мы что-то показать друг другу в самих плакатах, или нам остаётся только обменяться впечатлениями?
 
-#s2 .art{width:100%;padding:0;background:none;border:0;box-shadow:none;rotate:none}
-#s2 .art .drawn{rotate:none}
-#s2 .drawn svg{width:min(100%,540px);max-block-size:min(52vh,540px);font-family:inherit}
-@media (max-width:900px){
-#s2 .stage{align-content:start}
-#s2 .drawn svg{max-block-size:none}
-}
+Эстетика занимается красотой, искусством и тем, как мы их воспринимаем. И вопрос о том, чем вещь хороша, не всегда совпадает с вопросом о том, почему она мне нравится.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 8"><a href="#s7">← Назад</a><span>08 / 31</span><a href="#s9">Далее →</a></nav>
+  </footer>
+</article><article id="s9" class="slide layout-diagram has-visual" aria-labelledby="title-9">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>09</span> Логика</p>
+      <h2 id="title-9" tabindex="-1">Асфальт мокрый. Значит, был дождь?</h2></header>
+    <figure class="visual"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0ODAgMjQwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUiPgo8dGl0bGUgaWQ9InRpdGxlIj7QnNC+0LrRgNGL0Lkg0LDRgdGE0LDQu9GM0YI7INC/0YDQuNGH0LjQvdCwINC/0L7QutCwINC90LUg0L/QvtC60LDQt9Cw0L3QsDwvdGl0bGU+CjxkZWZzPgogIDxwYXRoIGlkPSJkcm9wIiBkPSJNMC01cS01IDcgMCA4IDUtMSAwLThaIiBmaWxsPSIjOGE2ZWFhIi8+CiAgPGcgaWQ9IndldCI+PHBhdGggZD0iTS0zNiAxcTE3LTYgMzEtM3Q0MiAxcTE1IDMgNCA3LTE2IDQtMzQgMi0xNS0yLTM5IDEtMTYtMS00LThaIiBmaWxsPSIjYTlkMmM0Ii8+PHBhdGggZD0iTS0yOSA0aDE5bTExIDBoMjUiIHN0cm9rZT0iI2ZmZjRlMyIgc3Ryb2tlLXdpZHRoPSIxLjYiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvZz4KICA8ZyBpZD0iY2FyIiBzdHJva2U9IiMzMjI3M2MiIHN0cm9rZS13aWR0aD0iMiIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBhdGggZD0ibS00OSAxMSA2LTEyIDE2LTQgMTEtMTVoMzZMMzUtNGwxMyA0IDQgMTF2OUgtNDlaIiBmaWxsPSIjZTQ5YTcxIi8+PHBhdGggZD0ibS0yMC01IDgtMTFoMjlMMjgtNVoiIGZpbGw9IiNmN2RhYzAiLz48Y2lyY2xlIGN4PSItMjkiIGN5PSIxOSIgcj0iOCIgZmlsbD0iIzUxNDI1NyIvPjxjaXJjbGUgY3g9IjMzIiBjeT0iMTkiIHI9IjgiIGZpbGw9IiM1MTQyNTciLz48L2c+CjwvZGVmcz48cmVjdCB3aWR0aD0iNDgwIiBoZWlnaHQ9IjI0MCIgcng9IjIzIiBmaWxsPSIjZmZmNGUzIi8+PHJlY3QgeD0iMjgiIHk9Ijc1IiB3aWR0aD0iNDI0IiBoZWlnaHQ9IjEyMCIgcng9IjIxIiBmaWxsPSIjNjI1NTZjIi8+PHBhdGggZD0iTTM4IDEzMmg0MDQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2I3YThiNSIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtZGFzaGFycmF5PSIyMCAxOSIvPjx1c2UgaHJlZj0iI3dldCIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjQwIDEyMCkgc2NhbGUoMy4wNSkiLz48dXNlIGhyZWY9IiN3ZXQiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDExNSAxNTcpIHNjYWxlKC45NSkiLz48dGV4dCB4PSIyNDAiIHk9IjUxIiBmaWxsPSIjMzIyNzNjIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjciIGZvbnQtd2VpZ2h0PSI3MDAiPtCc0L7QutGA0YvQuSDQsNGB0YTQsNC70YzRgjwvdGV4dD4KPC9zdmc+Cg==" alt="" decoding="async"></figure>
+    <div class="copy"><p class="lead">Пауза: достаточно ли наблюдения, чтобы сделать такой вывод?</p></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">Логика
+С логикой возьмём знакомый пример. Если прошёл дождь, асфальт мог намокнуть. Асфальт мокрый. Значит, прошёл дождь?
 
-#s3 .art{width:100%;padding:0;background:none;border:0;box-shadow:none;rotate:none}
-#s3 .art .drawn{rotate:none}
-#s3 .drawn svg{max-block-size:min(50vh,530px);font-family:inherit}
-@media (max-width:900px){
-#s3 .stage{align-content:start}
-#s3 .drawn svg{width:min(100%,480px);max-block-size:none}
-}
+[Пауза.]</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 9"><a href="#s8">← Назад</a><span>09 / 31</span><a href="#s10">Далее →</a></nav>
+  </footer>
+</article><article id="s10" class="slide layout-diagram has-visual" aria-labelledby="title-10">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>10</span> Логика</p>
+      <h2 id="title-10" tabindex="-1">А если работал разбрызгиватель?</h2></header>
+    <figure class="visual"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0ODAgMjQwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUiPgo8dGl0bGUgaWQ9InRpdGxlIj7Qn9C+0LvQuNCyINC60LDQuiDQtNGA0YPQs9Cw0Y8g0LLQvtC30LzQvtC20L3QsNGPINC/0YDQuNGH0LjQvdCwINC80L7QutGA0L7Qs9C+INCw0YHRhNCw0LvRjNGC0LA8L3RpdGxlPgo8ZGVmcz4KICA8cGF0aCBpZD0iZHJvcCIgZD0iTTAtNXEtNSA3IDAgOCA1LTEgMC04WiIgZmlsbD0iIzhhNmVhYSIvPgogIDxnIGlkPSJ3ZXQiPjxwYXRoIGQ9Ik0tMzYgMXExNy02IDMxLTN0NDIgMXExNSAzIDQgNy0xNiA0LTM0IDItMTUtMi0zOSAxLTE2LTEtNC04WiIgZmlsbD0iI2E5ZDJjNCIvPjxwYXRoIGQ9Ik0tMjkgNGgxOW0xMSAwaDI1IiBzdHJva2U9IiNmZmY0ZTMiIHN0cm9rZS13aWR0aD0iMS42IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L2c+CiAgPGcgaWQ9ImNhciIgc3Ryb2tlPSIjMzIyNzNjIiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxwYXRoIGQ9Im0tNDkgMTEgNi0xMiAxNi00IDExLTE1aDM2TDM1LTRsMTMgNCA0IDExdjlILTQ5WiIgZmlsbD0iI2U0OWE3MSIvPjxwYXRoIGQ9Im0tMjAtNSA4LTExaDI5TDI4LTVaIiBmaWxsPSIjZjdkYWMwIi8+PGNpcmNsZSBjeD0iLTI5IiBjeT0iMTkiIHI9IjgiIGZpbGw9IiM1MTQyNTciLz48Y2lyY2xlIGN4PSIzMyIgY3k9IjE5IiByPSI4IiBmaWxsPSIjNTE0MjU3Ii8+PC9nPgo8L2RlZnM+PHJlY3Qgd2lkdGg9IjQ4MCIgaGVpZ2h0PSIyNDAiIHJ4PSIyMyIgZmlsbD0iI2ZmZjRlMyIvPjxyZWN0IHg9IjI4IiB5PSI3NSIgd2lkdGg9IjQyNCIgaGVpZ2h0PSIxMjAiIHJ4PSIyMSIgZmlsbD0iIzYyNTU2YyIvPjxwYXRoIGQ9Ik0zOCAxMzJoNDA0IiBmaWxsPSJub25lIiBzdHJva2U9IiNiN2E4YjUiIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWRhc2hhcnJheT0iMjAgMTkiLz48dXNlIGhyZWY9IiN3ZXQiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI3NSAxMDcpIHNjYWxlKDIuMTUpIi8+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoLTMwMCAtMTkwKSBzY2FsZSgxLjcyKSI+PHBhdGggZD0iTTI1OSAyMjVxMTQtNyAzOCAwdjZoLTM4WiIgZmlsbD0iIzkzYjk5YiIvPgo8cGF0aCBkPSJNMjgwIDIyN3YtOWgxMSIgc3Ryb2tlPSIjMzIyNzNjIiBzdHJva2Utd2lkdGg9IjMiIGZpbGw9Im5vbmUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8cGF0aCBkPSJNMjg5IDIxNXEyNC0yNyA0OSAybS01MC00cTE1LTE4IDM4IDdtLTQxLThxLTctMTUtMjEtNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNTQ4Yjg0IiBzdHJva2Utd2lkdGg9IjEuOSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtZGFzaGFycmF5PSIzIDMiLz4KPC9nPjx0ZXh0IHg9IjI0MCIgeT0iNTEiIGZpbGw9IiMzMjI3M2MiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNiIgZm9udC13ZWlnaHQ9IjcwMCI+0KDQsNCx0L7RgtCw0Lsg0YDQsNC30LHRgNGL0LfQs9C40LLQsNGC0LXQu9GMPC90ZXh0Pgo8L3N2Zz4K" alt="" decoding="async"></figure>
+    <div class="copy"><p class="lead">Асфальт мог намокнуть и без дождя.</p><ul class="points"><li>Достаточно одной такой возможности, чтобы показать: вывод из наблюдения не следует с необходимостью.</li></ul></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">Не обязательно. Могла сработать поливалка. Причём дождь мог действительно пройти. Ошибка не в том, что вывод непременно ложный, а в том, что из одной этой вводной он не следует.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 10"><a href="#s9">← Назад</a><span>10 / 31</span><a href="#s11">Далее →</a></nav>
+  </footer>
+</article><article id="s11" class="slide layout-text" aria-labelledby="title-11">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>11</span> Логика</p>
+      <h2 id="title-11" tabindex="-1">Когда вывод следует из посылок</h2></header>
+    
+    <div class="copy"><ul class="points"><li>Посылка 1: на всех плакатах из этой пары есть фигура.</li><li>Посылка 2: плакат справа — один из этой пары.</li><li>Вывод: на плакате справа есть фигура.</li><li>Посылки могут быть истинными или ложными; следование — это невозможность истинных посылок при ложном выводе.</li></ul></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">Сравните с таким рассуждением: «Все плакаты этой серии напечатаны на бумаге. Этот плакат из этой серии. Значит, он напечатан на бумаге». Если обе посылки верны, заключение уже не может оказаться ложным. Можно отдельно проверить, действительно ли плакат из этой серии. Но это проверка посылки, а не проверка того, следует ли из неё вывод.
 
-#s4 .art{width:100%;padding:0;background:none;border:0;box-shadow:none;rotate:none}
-#s4 .art .drawn{rotate:none}
-#s4 .drawn svg{width:min(100%,560px);max-block-size:min(51vh,530px);font-family:inherit}
-#s4 .copy p:last-child{border-inline-start:3px solid #2f4965;padding-inline-start:.55em}
-@media (max-width:900px){
-#s4 .stage{align-content:start}
-#s4 .drawn svg{max-block-size:none}
-}
+Логика как раз позволяет развести эти вещи. Можно рассуждать правильно и ошибиться в исходных утверждениях. А можно начать с верных утверждений и сделать вывод, который они не дают права сделать.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 11"><a href="#s10">← Назад</a><span>11 / 31</span><a href="#s12">Далее →</a></nav>
+  </footer>
+</article><article id="s12" class="slide layout-text" aria-labelledby="title-12">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>12</span> Эпистемология</p>
+      <h2 id="title-12" tabindex="-1">От наблюдения — к вопросу о знании</h2></header>
+    
+    <div class="copy"><ul class="points"><li>Что мы видели? Мокрый асфальт.</li><li>Что предполагаем? Что прошёл дождь.</li><li>Как мы делали раньше: отделим наблюдение от объяснения. Что могло бы обосновать догадку?</li></ul></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">Эпистемология
+В примере с асфальтом логика помогла заметить, что вывод не следует. Но мы ведь можем спросить дальше: а что позволило бы нам узнать, шёл ли дождь? Вот здесь мы уже переходим к эпистемологии.
 
-#s5 .stage{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
-#s5 .pair-art{display:block;width:100%;padding:0;border:0;background:none;box-shadow:none;rotate:none}
-#s5 .apple-field{margin:0;color:#572e39;text-align:center;rotate:none;font-size:clamp(1rem,1.65vw,1.35rem);font-weight:700}
-#s5 .apple-field img{display:block;width:100%;height:auto;aspect-ratio:1.48;object-fit:cover;object-position:50% 50%;border-radius:22px}
-#s5 .apple-labels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin-top:.4em}
-#s5 .apple-join{display:block;width:100%;height:28px;margin-top:.2em}
-#s5 .apple-question{display:inline-block;padding:.15em .65em;border-bottom:2px dashed #925769}
-@media (max-width:900px){#s5 .stage{grid-template-columns:minmax(0,1fr);align-content:safe center} #s5 .pair-art{width:min(100%,480px)}}
+Мы её базу в двух прошлых темах уже потрогали. В одной разбирались, что нам даёт наблюдение. В другой — какие выводы можно сделать из того, что мы наблюдали. «Асфальт мокрый» — это одно. «Асфальт мокрый из-за дождя» — другое. Во втором случае мы уже говорим о причине, а её по одной луже не видно.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 12"><a href="#s11">← Назад</a><span>12 / 31</span><a href="#s13">Далее →</a></nav>
+  </footer>
+</article><article id="s13" class="slide layout-diagram has-visual" aria-labelledby="title-13">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>13</span> Эпистемология</p>
+      <h2 id="title-13" tabindex="-1">Мокрые крыши: признак, не доказательство</h2></header>
+    <figure class="visual"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0ODAgMjQwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUiPgo8dGl0bGUgaWQ9InRpdGxlIj7QnNC+0LrRgNGL0LUg0LrRgNGL0YjQuCDQstC00LDQu9C4INC+0YIg0L/QvtC70LjQstCwPC90aXRsZT4KPGRlZnM+CiAgPHBhdGggaWQ9ImRyb3AiIGQ9Ik0wLTVxLTUgNyAwIDggNS0xIDAtOFoiIGZpbGw9IiM4YTZlYWEiLz4KICA8ZyBpZD0id2V0Ij48cGF0aCBkPSJNLTM2IDFxMTctNiAzMS0zdDQyIDFxMTUgMyA0IDctMTYgNC0zNCAyLTE1LTItMzkgMS0xNi0xLTQtOFoiIGZpbGw9IiNhOWQyYzQiLz48cGF0aCBkPSJNLTI5IDRoMTltMTEgMGgyNSIgc3Ryb2tlPSIjZmZmNGUzIiBzdHJva2Utd2lkdGg9IjEuNiIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PC9nPgogIDxnIGlkPSJjYXIiIHN0cm9rZT0iIzMyMjczYyIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj48cGF0aCBkPSJtLTQ5IDExIDYtMTIgMTYtNCAxMS0xNWgzNkwzNS00bDEzIDQgNCAxMXY5SC00OVoiIGZpbGw9IiNlNDlhNzEiLz48cGF0aCBkPSJtLTIwLTUgOC0xMWgyOUwyOC01WiIgZmlsbD0iI2Y3ZGFjMCIvPjxjaXJjbGUgY3g9Ii0yOSIgY3k9IjE5IiByPSI4IiBmaWxsPSIjNTE0MjU3Ii8+PGNpcmNsZSBjeD0iMzMiIGN5PSIxOSIgcj0iOCIgZmlsbD0iIzUxNDI1NyIvPjwvZz4KPC9kZWZzPjxyZWN0IHdpZHRoPSI0ODAiIGhlaWdodD0iMjQwIiByeD0iMjMiIGZpbGw9IiNmZmY0ZTMiLz48cmVjdCB4PSIyOCIgeT0iNzYiIHdpZHRoPSIxMTYiIGhlaWdodD0iMTE3IiByeD0iMTUiIGZpbGw9IiNkYmViZDciLz48cGF0aCBkPSJNMTUwIDc5djExMSIgc3Ryb2tlPSIjNjA4NTc5IiBzdHJva2Utd2lkdGg9IjIiIHN0cm9rZS1kYXNoYXJyYXk9IjQgNiIvPjxyZWN0IHg9IjE2NCIgeT0iNzYiIHdpZHRoPSIyODciIGhlaWdodD0iMTE3IiByeD0iMTUiIGZpbGw9IiNlYWUwZjMiLz48dXNlIGhyZWY9IiNjYXIiIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI0MSAxNDApIi8+PHVzZSBocmVmPSIjY2FyIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzNzUgMTQwKSIvPjxwYXRoIGQ9Ik0yMjYgMTE2aDM0bTEwMCAwaDM0IiBzdHJva2U9IiM0ZTg1N2MiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHVzZSBocmVmPSIjZHJvcCIgeD0iMjI0IiB5PSIxMDQiLz48dXNlIGhyZWY9IiNkcm9wIiB4PSIzNjMiIHk9IjEwNiIvPjx1c2UgaHJlZj0iI2Ryb3AiIHg9IjM5MCIgeT0iOTkiLz48ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMTk2IC03OSkiPjxwYXRoIGQ9Ik0yNTkgMjI1cTE0LTcgMzggMHY2aC0zOFoiIGZpbGw9IiM5M2I5OWIiLz4KPHBhdGggZD0iTTI4MCAyMjd2LTloMTEiIHN0cm9rZT0iIzMyMjczYyIgc3Ryb2tlLXdpZHRoPSIzIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KPHBhdGggZD0iTTI4OSAyMTVxMjQtMjcgNDkgMm0tNTAtNHExNS0xOCAzOCA3bS00MS04cS03LTE1LTIxLTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzU0OGI4NCIgc3Ryb2tlLXdpZHRoPSIxLjkiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWRhc2hhcnJheT0iMyAzIi8+CjwvZz48dGV4dCB4PSI4NiIgeT0iMjIxIiBmaWxsPSIjMzIyNzNjIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMTgiIGZvbnQtd2VpZ2h0PSI3MDAiPtCX0L7QvdCwINC/0L7Qu9C40LLQsDwvdGV4dD48dGV4dCB4PSIzMDciIHk9IjIyMSIgZmlsbD0iIzMyMjczYyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIwIiBmb250LXdlaWdodD0iNzAwIj7QnNC+0LrRgNGL0LUg0LrRgNGL0YjQuCDQstC90LUg0LfQvtC90Ys8L3RleHQ+Cjwvc3ZnPgo=" alt="" decoding="async"></figure>
+    <div class="copy"><p class="lead">Крыши машин мокрые и за пределами зоны полива. Это довод в пользу дождя, но он не исключает все другие объяснения.</p></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">Допустим, мы вышли за угол и увидели, что мокрые не только тротуар, но и крыши машин. Это уже даёт нам больше оснований думать о дожде: поливалка у тротуара хуже объясняет всю картину. При этом больше оснований — ещё не то же самое, что доказательство. Мы можем спросить, что ещё стоит проверить и в какой момент у нас достаточно оснований сказать: «Я это знаю».</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 13"><a href="#s12">← Назад</a><span>13 / 31</span><a href="#s14">Далее →</a></nav>
+  </footer>
+</article><article id="s14" class="slide layout-text" aria-labelledby="title-14">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>14</span> Эпистемология</p>
+      <h2 id="title-14" tabindex="-1">Угадать — ещё не знать</h2></header>
+    
+    <div class="copy"><p class="lead">Если дождь и правда был, удачная догадка стала истинным убеждением. Но стала ли она знанием?</p><ul class="points"><li>Эпистемология исследует знание и то, чем оно отличается от просто верного убеждения.</li></ul></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">Эпистемология задаёт вопрос «Как мы познаём?». Что мы можем узнать из опыта? Когда можно доверять наблюдению? Что делает вывод обоснованным? И чем знание отличается от убеждения, которое случайно оказалось верным?</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 14"><a href="#s13">← Назад</a><span>14 / 31</span><a href="#s15">Далее →</a></nav>
+  </footer>
+</article><article id="s15" class="slide layout-diagram has-visual" aria-labelledby="title-15">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>15</span> Метафизика</p>
+      <h2 id="title-15" tabindex="-1">Одно после другого — или одно из-за другого?</h2></header>
+    <figure class="visual"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0ODAgMjYwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUiPgo8dGl0bGUgaWQ9InRpdGxlIj7QntC00L3QsCDQv9C+0YHQu9C10LTQvtCy0LDRgtC10LvRjNC90L7RgdGC0YwsINC00LLQsCDRgNCw0LfQvdGL0YUg0LLQvtC/0YDQvtGB0LA6INGH0YLQviDQv9C+0LfQttC1INC4INGH0YLQviDRgdGC0LDQu9C+INC/0YDQuNGH0LjQvdC+0Lk8L3RpdGxlPgo8cmVjdCB3aWR0aD0iNDgwIiBoZWlnaHQ9IjI2MCIgcng9IjIzIiBmaWxsPSIjZmZmNGUzIi8+PHJlY3QgeD0iMjEiIHk9IjEwNyIgd2lkdGg9IjEzNiIgaGVpZ2h0PSI1NiIgcng9IjEyIiBmaWxsPSIjZWFlMGYzIi8+PHJlY3QgeD0iMzIzIiB5PSIxMDAiIHdpZHRoPSIxMzYiIGhlaWdodD0iNzAiIHJ4PSIxMiIgZmlsbD0iI2RmZWRkYSIvPjxnIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzMyMjczYyIgc3Ryb2tlLXdpZHRoPSIzIiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiPjxwYXRoIGQ9Ik0xNTggMTE3UTI0MCA0OCAzMjIgMTE3bS0xMy0yIDEzIDItNS0xMiIvPjxwYXRoIGQ9Ik0xNTggMTU1cTgyIDcwIDE2NSAwbS01IDEyIDUtMTItMTMgMiIgc3Ryb2tlLWRhc2hhcnJheT0iNiA1Ii8+PC9nPjx0ZXh0IHg9Ijg5IiB5PSIxNDMiIGZpbGw9IiMzMjI3M2MiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyNSIgZm9udC13ZWlnaHQ9IjcwMCI+0JTQvtC20LTRjDwvdGV4dD48dGV4dCB4PSIzOTEiIHk9IjEzMCIgZmlsbD0iIzMyMjczYyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjIyIiBmb250LXdlaWdodD0iNzAwIj48dHNwYW4geD0iMzkxIj7QnNC+0LrRgNGL0Lk8L3RzcGFuPjx0c3BhbiB4PSIzOTEiIGR5PSIyNCI+0LDRgdGE0LDQu9GM0YI8L3RzcGFuPjwvdGV4dD48dGV4dCB4PSIyNDAiIHk9IjY3IiBmaWxsPSIjMzIyNzNjIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0ic3lzdGVtLXVpLHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjQiIGZvbnQtd2VpZ2h0PSI3MDAiPtCn0YLQviDQsdGL0LvQviDQv9C+0LfQttC1PzwvdGV4dD48dGV4dCB4PSIyNDAiIHk9IjIyNSIgZmlsbD0iIzMyMjczYyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9InN5c3RlbS11aSxzYW5zLXNlcmlmIiBmb250LXNpemU9IjI0IiBmb250LXdlaWdodD0iNzAwIj7Qp9GC0L4g0YHRgtCw0LvQviDQv9GA0LjRh9C40L3QvtC5PzwvdGV4dD4KPC9zdmc+Cg==" alt="" decoding="async"></figure>
+    <div class="copy"><p class="lead">Дождь закончился, асфальт мокрый. Но быть раньше — ещё не значит быть причиной.</p></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">Метафизика
+Теперь поменяем вопрос. Допустим, мы выяснили, что асфальт намочил дождь. Наблюдения помогли нам установить причину в этом случае. Но что мы вообще имеем в виду, когда говорим, что одно событие стало причиной другого? Мы говорим только о том, что события происходят в определённом порядке, или между ними есть связь, которую нельзя свести к порядку?</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 15"><a href="#s14">← Назад</a><span>15 / 31</span><a href="#s16">Далее →</a></nav>
+  </footer>
+</article><article id="s16" class="slide layout-text" aria-labelledby="title-16">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>16</span> Метафизика</p>
+      <h2 id="title-16" tabindex="-1">Что покажет камера? Чего она не решит?</h2></header>
+    
+    <div class="copy"><ul class="points"><li>Камера может зафиксировать последовательность событий.</li><li>Вопрос о структуре: что делает связь между событиями причинной, а не просто временной?</li></ul></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">Чтобы узнать, шёл ли дождь, можно посмотреть запись с камеры. Чтобы понять, что такое причинная связь, одной записи мало. И дело не в том, что надо найти камеру получше. У нас изменился сам вопрос.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 16"><a href="#s15">← Назад</a><span>16 / 31</span><a href="#s17">Далее →</a></nav>
+  </footer>
+</article><article id="s17" class="slide layout-text" aria-labelledby="title-17">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>17</span> Метафизика</p>
+      <h2 id="title-17" tabindex="-1">Вопросы о самом устройстве реальности</h2></header>
+    
+    <div class="copy"><ul class="points"><li>Что существует?</li><li>Что такое время?</li><li>Что значит быть причиной?</li><li>Чем возможное отличается от действительного?</li></ul></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">Это уже метафизика. Её вопрос я буду обозначать как «Что мы познаём?». Здесь «что» не значит «какие предметы находятся вокруг нас». Нас интересуют самые общие основания того, о чём мы говорим: что значит существовать, что такое время, что значит быть причиной, чем возможное отличается от действительного. Можно выяснить, во сколько начался дождь, и ни разу не задаться вопросом, что такое время. Метафизика начинается там, где мы задаём второй вопрос.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 17"><a href="#s16">← Назад</a><span>17 / 31</span><a href="#s18">Далее →</a></nav>
+  </footer>
+</article><article id="s18" class="slide layout-diagram has-visual" aria-labelledby="title-18">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>18</span> Метафизика</p>
+      <h2 id="title-18" tabindex="-1">Три плаката и число три</h2></header>
+    <figure class="visual"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0ODAgMzIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+Cjx0aXRsZSBpZD0idGl0bGUiPtCi0YDQuCDQv9C70LDQutCw0YLQsCDQuCDRh9C40YHQu9C+INGC0YDQuDwvdGl0bGU+CjxkZXNjIGlkPSJkZXNjIj7QodC70LXQstCwINGC0YDQuCDQvtGC0LTQtdC70YzQvdGL0YUg0LHRg9C80LDQttC90YvRhSDQv9C70LDQutCw0YLQsC4g0KHQv9GA0LDQstCwIOKAlCDRhtC40YTRgNCwIDMg0LrQsNC6INC+0LHQvtC30L3QsNGH0LXQvdC40LUg0YfQuNGB0LvQsCwg0LAg0L3QtSDQtdGJ0ZEg0L7QtNC40L0g0L/Qu9Cw0LrQsNGCLjwvZGVzYz4KPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjQ4MCIgaGVpZ2h0PSIzMjAiIHJ4PSIyNCIgZmlsbD0iI2ZmZjRkZiIvPgo8cmVjdCB4PSIyNCIgeT0iNDIiIHdpZHRoPSIyNDYiIGhlaWdodD0iMjM2IiByeD0iMjIiIGZpbGw9IiNmZmUwYmQiLz4KPHJlY3QgeD0iMjg2IiB5PSI0MiIgd2lkdGg9IjE3MCIgaGVpZ2h0PSIyMzYiIHJ4PSIyMiIgZmlsbD0iI2RlZTJmZiIvPgo8ZyBzdHJva2U9IiMyNTI0M2EiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDcgMTE3KSByb3RhdGUoLTkgMzUgNTMpIj48cmVjdCB4PSI1IiB5PSI2IiB3aWR0aD0iNzAiIGhlaWdodD0iMTA2IiByeD0iNCIgZmlsbD0iIzI1MjQzYSIvPjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI3MCIgaGVpZ2h0PSIxMDYiIHJ4PSI0IiBmaWxsPSIjZmZmOWViIi8+PGNpcmNsZSBjeD0iMzUiIGN5PSI0MyIgcj0iMTkiIGZpbGw9IiNmZmFiNjYiLz48cGF0aCBkPSJNMTcgODFoMzYiIGZpbGw9Im5vbmUiIC8+PC9nPgo8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNzAgMTE3KSByb3RhdGUoOSAzNSA1MykiPjxyZWN0IHg9IjUiIHk9IjYiIHdpZHRoPSI3MCIgaGVpZ2h0PSIxMDYiIHJ4PSI0IiBmaWxsPSIjMjUyNDNhIi8+PHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjcwIiBoZWlnaHQ9IjEwNiIgcng9IjQiIGZpbGw9IiNmZmY5ZWIiLz48cmVjdCB4PSIxNiIgeT0iMjQiIHdpZHRoPSIzOCIgaGVpZ2h0PSIzOCIgcng9IjUiIGZpbGw9IiNhYWI1ZmYiLz48cGF0aCBkPSJNMTcgODFoMzYiIGZpbGw9Im5vbmUiIC8+PC9nPgo8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMTAgODkpIj48cmVjdCB4PSI1IiB5PSI2IiB3aWR0aD0iNzAiIGhlaWdodD0iMTA2IiByeD0iNCIgZmlsbD0iIzI1MjQzYSIvPjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI3MCIgaGVpZ2h0PSIxMDYiIHJ4PSI0IiBmaWxsPSIjZmZmOWViIi8+PHBhdGggZD0iTTM1IDIyIDU3IDY0SDEzWiIgZmlsbD0iI2E1ZTJjMiIgLz48cGF0aCBkPSJNMTcgODFoMzYiIGZpbGw9Im5vbmUiIC8+PC9nPgo8cGF0aCBkPSJNMzQ2IDExN0MzNTMgMTA3IDM2MyAxMDMgMzc1IDEwM2MxNyAwIDI5IDkgMjkgMjMgMCAxNS0xMiAyNi0zMyAyN2gtN203IDBjMjMgMCAzNyAxMSAzNyAyOCAwIDE4LTE0IDMwLTM0IDMwLTE1IDAtMjgtNi0zNi0xNyIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxMyIvPgo8L2c+Cjwvc3ZnPgo=" alt="" decoding="async"></figure>
+    <div class="copy"><ul class="points"><li>Метафизическая линия: как устроена реальность?</li><li>Онтологическая линия: что существует? Вот три плаката — а существует ли само число три независимо от этих предметов и нашего счёта?</li></ul></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">В этой лекции я буду различать внутри метафизики две линии: онтологию, которая спрашивает о бытии, и генологию, которая спрашивает о Едином.
 
-#s6 .stage{grid-template-columns:minmax(0,1fr);align-content:safe center;gap:clamp(12px,2.5vh,22px)}
-#s6 .copy{font-size:clamp(1rem,1.65vw,1.4rem)}
-#s6 .copy h2{font-size:clamp(1.85rem,4.45vw,4.5rem);text-wrap:initial}
-#s6 .hypothesis-art{display:block;width:100%;padding:0;border:0;background:none;box-shadow:none;rotate:none}
-#s6 .hypothesis-table{width:100%;table-layout:fixed;border-collapse:separate;border-spacing:0 .3em;rotate:none;text-align:left;font-size:clamp(1rem,2vw,1.65rem);line-height:1.23}
-#s6 .hypothesis-table th,#s6 .hypothesis-table td{padding:.65em .85em;text-align:left;overflow-wrap:break-word}
-#s6 .hypothesis-table thead th{padding-block:.12em;font-size:.82em}
-#s6 .hypothesis-table tbody th{background:#e5f8ea;border-radius:12px 0 0 12px;font-weight:500}
-#s6 .hypothesis-table td{background:#fff8eb;border-inline-start:2px dashed #547462;border-radius:0 12px 12px 0}
-@media (max-width:900px){#s6 .hypothesis-table th,#s6 .hypothesis-table td{padding-inline:.55em}}
+В онтологии нас интересует, что существует и что значит существовать. Например, есть три плаката, и мы можем их пересчитать. А существует ли само число три независимо от того, что именно мы считаем, и от того, есть ли вообще кому считать? Тут вопрос уже о том, что мы признаём существующим и в каком смысле.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 18"><a href="#s17">← Назад</a><span>18 / 31</span><a href="#s19">Далее →</a></nav>
+  </footer>
+</article><article id="s19" class="slide layout-diagram has-visual" aria-labelledby="title-19">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>19</span> Метафизика</p>
+      <h2 id="title-19" tabindex="-1">Генология: Единое — не число 1</h2></header>
+    <figure class="visual"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0ODAgMzIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+Cjx0aXRsZSBpZD0idGl0bGUiPtCm0LXQu9C+0LUg0Lgg0LzQvdC+0LbQtdGB0YLQstC+INGH0LDRgdGC0LXQuTwvdGl0bGU+CjxkZXNjIGlkPSJkZXNjIj7QodC70LXQstCwINGC0YDQuCDRhtCy0LXRgtC90YvQtSDQtNC10YLQsNC70Lgg0L7QsdGA0LDQt9GD0Y7RgiDQutGA0YPQszsg0YHQv9GA0LDQstCwINGC0LUg0LbQtSDQtNC10YLQsNC70Lgg0L/QvtC60LDQt9Cw0L3RiyDQv9C+0YDQvtC30L3RjC4g0K3RgtC+INC/0YDQuNC80LXRgCDQutC+0LzQv9C+0LfQuNGG0LjQuCwg0LAg0L3QtSDQtNC+0LrQsNC30LDRgtC10LvRjNGB0YLQstC+INC80LXRgtCw0YTQuNC30LjRh9C10YHQutC+0LPQviDRgtC10LfQuNGB0LAuPC9kZXNjPgo8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjMyMCIgcng9IjI0IiBmaWxsPSIjZmZmNGRmIi8+CjxyZWN0IHg9IjI0IiB5PSI0MiIgd2lkdGg9IjIwOCIgaGVpZ2h0PSIyMzYiIHJ4PSIyMiIgZmlsbD0iI2RkZjRlNiIvPgo8cmVjdCB4PSIyNDgiIHk9IjQyIiB3aWR0aD0iMjA4IiBoZWlnaHQ9IjIzNiIgcng9IjIyIiBmaWxsPSIjZGVlMmZmIi8+CjxnIHN0cm9rZT0iIzI1MjQzYSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgo8cGF0aCBkPSJNLTY1IDBhNjUgNjUgMCAwIDEgMTMwIDB6IiBmaWxsPSIjZmZhYjY2IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjggMTYwKSIvPgo8cGF0aCBkPSJNMCA2NUE2NSA2NSAwIDAgMS02NSAwSDBaIiBmaWxsPSIjYTVlMmMyIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjggMTYwKSIvPgo8cGF0aCBkPSJNNjUgMEE2NSA2NSAwIDAgMSAwIDY1VjBaIiBmaWxsPSIjYWFiNWZmIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMjggMTYwKSIvPgo8cGF0aCBkPSJNLTY1IDBhNjUgNjUgMCAwIDEgMTMwIDB6IiBmaWxsPSIjZmZhYjY2IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzNTIgMTQ4KSIvPgo8cGF0aCBkPSJNMCA2NUE2NSA2NSAwIDAgMS02NSAwSDBaIiBmaWxsPSIjYTVlMmMyIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzMzkgMTcyKSIvPgo8cGF0aCBkPSJNNjUgMEE2NSA2NSAwIDAgMSAwIDY1VjBaIiBmaWxsPSIjYWFiNWZmIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgzNjUgMTcyKSIvPgo8L2c+Cjwvc3ZnPgo=" alt="" decoding="async"></figure>
+    <div class="copy"><p class="lead">Вопрос не в том, сколько предметов мы насчитали, а в том, что позволяет многому быть одним целым.</p></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">В генологии вопрос другой: как мыслить Единое и как оно относится ко множеству? Речь не о числе один. Речь о единстве как предельном основании: можно ли через него понять, почему многое вообще составляет целое? Пока нам достаточно различить эти два вопроса. К бытию мы вернёмся уже в следующей теме.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 19"><a href="#s18">← Назад</a><span>19 / 31</span><a href="#s20">Далее →</a></nav>
+  </footer>
+</article><article id="s20" class="slide layout-diagram has-visual" aria-labelledby="title-20">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>20</span> Два основания</p>
+      <h2 id="title-20" tabindex="-1">Обзор от ИИ: возвращаемся к списку</h2></header>
+    <figure class="visual"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMjAiIGhlaWdodD0iMjQ2IiB2aWV3Qm94PSIwIDAgMzIwIDI0NiIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIGRlc2MiIHhtbDpsYW5nPSJydSI+CiAgPHRpdGxlIGlkPSJ0aXRsZSI+0J7QsdC30L7RgCDQvtGCINCY0Jgg4oCUINGA0LXQutC+0L3RgdGC0YDRg9C60YbQuNGPINGE0YDQsNCz0LzQtdC90YLQsDwvdGl0bGU+CiAgPGRlc2MgaWQ9ImRlc2MiPtCS0L7RgiDQutGA0LDRgtC60L4sINGH0LXQvCDQt9Cw0L3QuNC80LDQtdGC0YHRjyDQutCw0LbQtNGL0Lkg0LjQtyDQvdC40YU6INCc0LXRgtCw0YTQuNC30LjQutCwICjQvtC90YLQvtC70L7Qs9C40Y8pLCDQrdC/0LjRgdGC0LXQvNC+0LvQvtCz0LjRjyAo0LPQvdC+0YHQtdC+0LvQvtCz0LjRjyksINCb0L7Qs9C40LrQsCwg0K3RgtC40LrQsCwg0K3RgdGC0LXRgtC40LrQsC48L2Rlc2M+CiAgPHJlY3Qgd2lkdGg9IjMyMCIgaGVpZ2h0PSIyNDYiIHJ4PSIxMiIgZmlsbD0iIzIwMjEyNCIvPgogIDxwYXRoIGZpbGw9IiNhOGM3ZmEiIGQ9Ik0yMyAxMmMwIDUuNiAzLjQgOSA5IDktNS42IDAtOSAzLjQtOSA5IDAtNS42LTMuNC05LTktOSA1LjYgMCA5LTMuNCA5LTl6Ii8+CiAgPGcgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiPgogICAgPHRleHQgeD0iMzkiIHk9IjI3IiBmaWxsPSIjYThjN2ZhIiBmb250LXNpemU9IjE3IiBmb250LXdlaWdodD0iNjAwIj7QntCx0LfQvtGAINC+0YIg0JjQmDwvdGV4dD4KICAgIDx0ZXh0IHg9IjE1IiB5PSI1MiIgZmlsbD0iI2U4ZWFlZCIgZm9udC1zaXplPSIxNiI+PHRzcGFuIHg9IjE1Ij7QktC+0YIg0LrRgNCw0YLQutC+LCDRh9C10Lwg0LfQsNC90LjQvNCw0LXRgtGB0Y88L3RzcGFuPiA8dHNwYW4geD0iMTUiIGR5PSIyMCI+0LrQsNC20LTRi9C5INC40Lcg0L3QuNGFOjwvdHNwYW4+PC90ZXh0PgogICAgPGcgZmlsbD0iI2U4ZWFlZCIgZm9udC1zaXplPSIyMCIgZm9udC13ZWlnaHQ9IjcwMCI+CiAgICAgIDxjaXJjbGUgY3g9IjIwIiBjeT0iOTgiIHI9IjIuMiIvPjx0ZXh0IHg9IjMxIiB5PSIxMDUiPtCc0LXRgtCw0YTQuNC30LjQutCwICjQvtC90YLQvtC70L7Qs9C40Y8pPC90ZXh0PgogICAgICA8Y2lyY2xlIGN4PSIyMCIgY3k9IjEyNSIgcj0iMi4yIi8+PHRleHQgeD0iMzEiIHk9IjEzMiIgZm9udC1zaXplPSIxOCI+0K3Qv9C40YHRgtC10LzQvtC70L7Qs9C40Y8gKNCz0L3QvtGB0LXQvtC70L7Qs9C40Y8pPC90ZXh0PgogICAgICA8Y2lyY2xlIGN4PSIyMCIgY3k9IjE1MiIgcj0iMi4yIi8+PHRleHQgeD0iMzEiIHk9IjE1OSI+0JvQvtCz0LjQutCwPC90ZXh0PgogICAgICA8Y2lyY2xlIGN4PSIyMCIgY3k9IjE3OSIgcj0iMi4yIi8+PHRleHQgeD0iMzEiIHk9IjE4NiI+0K3RgtC40LrQsDwvdGV4dD4KICAgICAgPGNpcmNsZSBjeD0iMjAiIGN5PSIyMDYiIHI9IjIuMiIvPjx0ZXh0IHg9IjMxIiB5PSIyMTMiPtCt0YHRgtC10YLQuNC60LA8L3RleHQ+CiAgICA8L2c+CiAgICA8dGV4dCB4PSIzMDUiIHk9IjIzMyIgdGV4dC1hbmNob3I9ImVuZCIgZmlsbD0iI2JkYzFjNiIgZm9udC1zaXplPSIxMiI+0KDQtdC60L7QvdGB0YLRgNGD0LrRhtC40Y8g0YTRgNCw0LPQvNC10L3RgtCwPC90ZXh0PgogIDwvZz4KPC9zdmc+Cg==" alt="" decoding="async"></figure>
+    <div class="copy"><p class="lead">В этой лекции онтология — часть метафизики: она спрашивает, что существует. Это авторское употребление, не общая классификация.</p><ul class="points"><li>Метафизика (онтология)</li><li>Эпистемология (гносеология)</li><li>Логика</li><li>Этика</li><li>Эстетика</li></ul></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">Почему я оставляю два основных раздела
+[Снова на экране — скриншот с пятью разделами.]
 
-#s7 .conflict-art{width:100%;border:0;padding:0;background:none;box-shadow:none;rotate:none}
-#s7 .conflict-art .drawn{rotate:none}
-#s7 .conflict-art svg{max-block-size:min(46vh,430px)}
-@media (max-width:900px){#s7 .stage{align-content:safe center} #s7 .conflict-art{width:min(100%,480px)} #s7 .conflict-art svg{max-block-size:none}}
+Теперь вернёмся к списку. Этика, эстетика и логика никуда не делись. Я считаю их второстепенными в этом делении. Не потому, что они менее важны, а потому, что важность темы сама по себе ещё не объясняет, почему ей нужно место на одном уровне с эпистемологией и метафизикой.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 20"><a href="#s19">← Назад</a><span>20 / 31</span><a href="#s21">Далее →</a></nav>
+  </footer>
+</article><article id="s21" class="slide layout-diagram has-visual" aria-labelledby="title-21">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>21</span> Два основания</p>
+      <h2 id="title-21" tabindex="-1">Два предмета, одна краснота?</h2></header>
+    <figure class="visual"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0ODAgMzIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+Cjx0aXRsZSBpZD0idGl0bGUiPtCU0LLQsCDQutGA0LDRgdC90YvRhSDQv9GA0LXQtNC80LXRgtCwPC90aXRsZT4KPGRlc2MgaWQ9ImRlc2MiPtCv0LHQu9C+0LrQviDQuCDQutGA0YPQttC60LAg4oCUINGA0LDQt9C90YvQtSDQv9GA0LXQtNC80LXRgtGLLCDQvtC60YDQsNGI0LXQvdC90YvQtSDQvtC00L3QuNC8INC4INGC0LXQvCDQttC1INC+0YLRgtC10L3QutC+0Lwg0LrRgNCw0YHQvdC+0LPQvi48L2Rlc2M+CjxyZWN0IHg9IjAiIHk9IjAiIHdpZHRoPSI0ODAiIGhlaWdodD0iMzIwIiByeD0iMjQiIGZpbGw9IiNmZmY0ZGYiLz4KPHJlY3QgeD0iMjQiIHk9IjQyIiB3aWR0aD0iNDMyIiBoZWlnaHQ9IjIzNiIgcng9IjIyIiBmaWxsPSIjZmZlMGJkIi8+CjxnIHN0cm9rZT0iIzI1MjQzYSIgc3Ryb2tlLXdpZHRoPSI0IiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPgo8cGF0aCBkPSJNODIgMjI1aDEwNG05MCAwaDEyMyIgZmlsbD0ibm9uZSIgb3BhY2l0eT0iLjI3Ii8+CjxwYXRoIGQ9Ik0xMzMgMTI4YzItMTYtMi0yNy0xMS0zNiIgZmlsbD0ibm9uZSIgLz4KPHBhdGggZD0iTTEzNCAxMTRjNS0xOSAyMC0yNiAzOS0yMy00IDE3LTE4IDI1LTM5IDIzWiIgZmlsbD0iI2E1ZTJjMiIgLz4KPHBhdGggZD0iTTEzMyAxMzJjLTE1LTgtMzQtOS00NSA0LTEzIDE1LTkgMzcgMiA1OCA2IDEzIDE2IDI1IDI5IDI1IDYgMCAxMC0zIDE1LTMgNiAwIDEwIDMgMTYgMyAxMyAwIDIzLTEyIDI5LTI1IDExLTIxIDE1LTQzIDItNTgtMTEtMTMtMzAtMTItNDgtNFoiIGZpbGw9IiNkOTJlNDAiIC8+CjxwYXRoIGQ9Ik0zNjggMTQ0aDE2YzE0IDAgMjIgOCAyMiAyMHY3YzAgMTQtOSAyMi0yMiAyMmgtMTh2LTEzaDE3YzcgMCAxMC00IDEwLTEwdi01YzAtNS0zLTgtMTAtOGgtMTVaIiBmaWxsPSIjZDkyZTQwIiAvPgo8cGF0aCBkPSJNMjc0IDEzNmg5OXY1OGMwIDE1LTEyIDI1LTI5IDI1aC00MWMtMTcgMC0yOS0xMC0yOS0yNVoiIGZpbGw9IiNkOTJlNDAiIC8+CjxlbGxpcHNlIGN4PSIzMjMuNSIgY3k9IjEzNiIgcng9IjQ5LjUiIHJ5PSIxMyIgZmlsbD0iI2ZmZjRkZiIvPgo8L2c+Cjwvc3ZnPgo=" alt="" decoding="async"></figure>
+    <div class="copy"><p class="lead">Яблоко и кружка красные. Есть ли у них одно общее свойство — универсалия? Само сходство ещё не доказывает, что универсалия существует.</p></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">Возьмём универсалии. Мы видим два красных предмета и называем оба красными. Что у них общего? Есть ли у них одно и то же свойство в каком-то смысле независимо от нас? Или мы видим сходство и обозначаем его одним словом? Это самостоятельная философская проблема. Если достаточно того, что вопрос важный и о нём можно долго спорить, почему бы не поставить рядом с этикой и эстетикой ещё и учение об универсалиях? И что тогда помешает продолжать список по тому же принципу?
 
-#s8 .stage{grid-template-columns:minmax(0,1fr);align-content:safe center;gap:clamp(14px,3vh,28px)}
-#s8 .copy h2{font-size:clamp(2rem,5vw,4.8rem);text-wrap:initial}
-#s8 .ethics-art{display:block;justify-self:center;width:min(100%,850px);border:0;padding:0;background:none;box-shadow:none;rotate:none}
-#s8 .ethics-figure{margin:0;position:relative;isolation:isolate;text-align:center;rotate:none;color:#3e2c59;font-size:clamp(1rem,1.85vw,1.48rem);line-height:1.24}
-#s8 .promise{position:relative;z-index:1;width:fit-content;max-width:100%;margin:auto;padding:.55em .9em;background:#f5eaff;border:1px solid #6b548e;border-radius:14px}
-#s8 .promise span{font-weight:700;font-size:.76em}
-#s8 .promise p{margin:.15em 0 0;font-weight:650}
-#s8 .lenses{position:absolute;z-index:-1;inset:24% 0 auto;width:100%;height:78%;pointer-events:none}
-#s8 .ethics-figure ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding:0 13%;margin:1.1em 0 0;gap:9%;list-style:none}
-#s8 .lens-label{display:block;margin-block-end:.3em}
-@media (max-width:900px){#s8 .ethics-figure ul{padding-inline:8%;gap:7%} #s8 .lenses{inset-block-start:36%;height:65%}}
+Из примера с универсалиями ещё не следует, что разделов должно быть ровно два. Он показывает, почему я выбираю другой признак для деления. Я смотрю на то, какой вопрос мы задаём, а не только на то, о какой теме говорим.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 21"><a href="#s20">← Назад</a><span>21 / 31</span><a href="#s22">Далее →</a></nav>
+  </footer>
+</article><article id="s22" class="slide layout-text" aria-labelledby="title-22">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>22</span> Два основания</p>
+      <h2 id="title-22" tabindex="-1">Два вопроса к одному примеру</h2></header>
+    
+    <div class="copy"><ul class="points"><li>Онтологический: существует ли общее свойство независимо от нас?</li><li>Эпистемологический: как мы узнаём одно и то же свойство в разных вещах?</li></ul></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">[На экране остаются два вопроса: «Как мы познаём?» и «Что мы познаём?»]
 
-#s9 .art {width:100%;padding:0;border:0;background:none;box-shadow:none;rotate:none;justify-self:center;max-inline-size:520px}
-#s9 .art * {rotate:none}
-#s9 .drawn svg {max-block-size:none}
+Как мы познаём? Это эпистемология. Если довести вопрос до основания, речь уже не о том, где найти нужную информацию, а о том, что вообще позволяет отличить знание от догадки.
 
-#s10 .art {width:100%;padding:0;border:0;background:none;box-shadow:none;rotate:none;justify-self:center;max-inline-size:580px}
-#s10 .art * {rotate:none}
-#s10 .poster-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2vw,24px);width:100%}
-#s10 .poster {min-width:0;margin:0;text-align:center;font-size:clamp(1.18rem,2.1vw,1.6rem);font-weight:700}
-#s10 .poster svg, #s10 .poster img {display:block;width:100%;height:auto;aspect-ratio:1;object-fit:contain;border:2px solid #394060;border-radius:6px}
-#s10 .poster figcaption {margin-block-start:.4em}
+Что мы познаём? Это метафизика. Здесь нас интересует не перечень всего, что мы видим, а то, что существует и как понимать самые общие свойства и основания реальности.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 22"><a href="#s21">← Назад</a><span>22 / 31</span><a href="#s23">Далее →</a></nav>
+  </footer>
+</article><article id="s23" class="slide layout-diagram has-visual" aria-labelledby="title-23">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>23</span> Два основания</p>
+      <h2 id="title-23" tabindex="-1">Камертон, след, переживание</h2></header>
+    <figure class="visual"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA0ODAgMzIwIiByb2xlPSJpbWciIGFyaWEtbGFiZWxsZWRieT0idGl0bGUgZGVzYyI+Cjx0aXRsZSBpZD0idGl0bGUiPtCa0LDQvNC10YDRgtC+0L0sINC30LLRg9C60L7QstCw0Y8g0LLQvtC70L3QsCDQuCDRgdC70YPRiNCw0YLQtdC70Yw8L3RpdGxlPgo8ZGVzYyBpZD0iZGVzYyI+0KLRgNC4INC40LfQvtCx0YDQsNC20LXQvdC40Y8g0YDQsNC30LvQuNGH0LDRjtGCINC40YHRgtC+0YfQvdC40LosINGD0YHQu9C+0LLQvdC+0LUg0LjQt9C+0LHRgNCw0LbQtdC90LjQtSDQt9Cy0YPQutC+0LLQvtC5INCy0L7Qu9C90Ysg0LHQtdC3INGI0LrQsNC70Ysg0Lgg0YHQu9GD0YjQsNGC0LXQu9GPLCDQstC+0YHQv9GA0LjQvdC40LzQsNGO0YnQtdCz0L4g0LfQstGD0LouPC9kZXNjPgo8cmVjdCB4PSIwIiB5PSIwIiB3aWR0aD0iNDgwIiBoZWlnaHQ9IjMyMCIgcng9IjI0IiBmaWxsPSIjZmZmNGRmIi8+CjxyZWN0IHg9IjI0IiB5PSI0MiIgd2lkdGg9IjEzNCIgaGVpZ2h0PSIyMzYiIHJ4PSIyMiIgZmlsbD0iI2ZmZTBiZCIvPgo8cmVjdCB4PSIxNzMiIHk9IjQyIiB3aWR0aD0iMTM0IiBoZWlnaHQ9IjIzNiIgcng9IjIyIiBmaWxsPSIjZGVlMmZmIi8+CjxyZWN0IHg9IjMyMiIgeT0iNDIiIHdpZHRoPSIxMzQiIGhlaWdodD0iMjM2IiByeD0iMjIiIGZpbGw9IiNkZGY0ZTYiLz4KPGcgc3Ryb2tlPSIjMjUyNDNhIiBzdHJva2Utd2lkdGg9IjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+CjxwYXRoIGQ9Ik02NyA5M2gxM3Y1NGMwIDggNCAxMyAxMSAxM3MxMS01IDExLTEzVjkzaDEzdjU0YzAgMTItNyAyMS0xNyAyNHY0OUg4NHYtNDljLTEwLTMtMTctMTItMTctMjRaIiBmaWxsPSIjZmZhYjY2IiAvPgo8cGF0aCBkPSJNMTkzIDE2MGMxMSAwIDEwLTM1IDIzLTM1czExIDcwIDI0IDcwIDExLTcwIDI0LTcwIDEyIDM1IDIzIDM1IiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjUiLz4KPHBhdGggZD0iTTQwOCAyMjR2LTI3YzEyLTEzIDE5LTI1IDE5LTQzIDAtMjUtMTctNDMtNDEtNDMtMjIgMC0zOSAxNi0zOSAzOWwtMTAgMTljLTEgMyAwIDUgMyA2bDkgMnYxMmMwIDYgNCAxMCAxMCAxMGgxNHYyNVoiIGZpbGw9IiNhNWUyYzIiIC8+CjxwYXRoIGQ9Ik0zODUgMTU4Yy0xLTggNS0xNCAxMi0xMyA4IDEgMTEgOSA4IDE1LTMgNi05IDYtMTAgMTMtMSAzLTQgNC03IDIiIGZpbGw9Im5vbmUiIC8+CjwvZz4KPC9zdmc+Cg==" alt="" decoding="async"></figure>
+    <div class="copy"><ul class="points"><li>Источник: колеблется камертон.</li><li>След: звуковую волну можно зарегистрировать.</li><li>Переживание: мы слышим звук. Что именно нам дано в опыте?</li></ul></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">Разницу между этими вопросами можно услышать на простом примере. Если ударить по камертону, мы услышим тон. Если записать колебания давления воздуха, по графику можно узнать частоту. Но сам график не звучит. Теперь можно спросить: что мы можем узнать о переживании звука по измерению, по рассказу слушателя или по собственному опыту? А можно спросить: чем является само переживание? Например, исчерпывается ли оно физическим процессом? График сам этого не решает. Он помогает увидеть, почему узнать что-то о явлении и ответить на вопрос, чем оно является, — разные задачи.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 23"><a href="#s22">← Назад</a><span>23 / 31</span><a href="#s24">Далее →</a></nav>
+  </footer>
+</article><article id="s24" class="slide layout-text" aria-labelledby="title-24">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>24</span> Два основания</p>
+      <h2 id="title-24" tabindex="-1">От «обещал» к «должен»</h2></header>
+    
+    <div class="copy"><ul class="points"><li>Факт: я обещал помочь.</li><li>Нормативная посылка: обещания следует выполнять, если нет более веской причины поступить иначе.</li><li>Именно эта посылка связывает факт с выводом об обязанности.</li></ul></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">Теперь посмотрим, что происходит с первыми тремя разделами.
 
-#s11 .art {width:100%;padding:0;border:0;background:none;box-shadow:none;rotate:none;justify-self:center;max-inline-size:min(500px,60vh)}
-#s11 .art * {rotate:none}
-#s11 .reading-frames {display:grid;position:relative;width:100%}
-#s11 .reading-frames svg {grid-area:1/1;display:block;width:100%;height:auto}
-#s11 .reading-frames img {position:absolute;z-index:1;inset-block-start:24.103%;inset-inline-start:30%;width:40%;height:auto;aspect-ratio:1;object-fit:cover;object-view-box:inset(25% 15% 5% 15%);border:2px solid #394060;border-radius:5px}
-#s11 .property-line {z-index:2}
+Возьмём этику. Я думаю, что должен помочь соседу, потому что обещал. Если меня спрашивают, чем я обосновываю этот вывод, это вопрос о том, как я пришёл к моральному суждению. Тут можно заметить, что из одного факта «я обещал» вывод «я должен прийти» не получится без ещё одной посылки. Например: «Если дал обещание и нет более веской причины его нарушить, его следует выполнить». Эту посылку тоже можно обсуждать.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 24"><a href="#s23">← Назад</a><span>24 / 31</span><a href="#s25">Далее →</a></nav>
+  </footer>
+</article><article id="s25" class="slide layout-text" aria-labelledby="title-25">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>25</span> Два основания</p>
+      <h2 id="title-25" tabindex="-1">Обязанность или принятое правило?</h2></header>
+    
+    <div class="copy"><p class="lead">Обязывает ли обещание независимо от того, какие правила мы признаём, или сила обещания держится на человеческих установлениях?</p></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">А если я спрашиваю, от чего зависит сама обязательность обещания, вопрос меняется. Есть ли у меня обязанность независимо от того, что я сейчас чувствую и чего от меня ждут? Или обязательность держится на правилах, которые люди признают? Это уже метафизическая сторона этики.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 25"><a href="#s24">← Назад</a><span>25 / 31</span><a href="#s26">Далее →</a></nav>
+  </footer>
+</article><article id="s26" class="slide layout-text" aria-labelledby="title-26">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>26</span> Два основания</p>
+      <h2 id="title-26" tabindex="-1">Решение всё равно за нами</h2></header>
+    
+    <div class="copy"><p class="lead">Можно спорить об основании обязанности. Но соседка ждёт ответа, и решать, как поступить, нужно сейчас.</p></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">При этом соседу всё равно нужно знать, придёте вы или нет. Вопрос «Как мне поступить?» остаётся практическим. Эти два разбора не принимают решение за вас. Они показывают, на какие основания вы опираетесь, когда решаете, и что должно быть верно, чтобы эти основания работали.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 26"><a href="#s25">← Назад</a><span>26 / 31</span><a href="#s27">Далее →</a></nav>
+  </footer>
+</article><article id="s27" class="slide layout-text" aria-labelledby="title-27">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>27</span> Два основания</p>
+      <h2 id="title-27" tabindex="-1">Как мы узнаём красоту?</h2></header>
+    
+    <div class="copy"><ul class="points"><li>Как мы распознаём красоту и чем обосновываем свою оценку?</li><li>Есть ли у такой оценки основания, независимые от нашего восприятия и вкуса?</li></ul></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">С эстетикой похоже. Если я спрашиваю, как мы распознаём красоту и насколько нашему суждению можно доверять, я спрашиваю о познании. Может быть, привычка к определённому искусству помогает мне замечать то, чего я раньше не видел. А может быть, я просто привык считать красивым всё, что сделано в знакомой манере. Как их различить?
 
-#s12 .stage{grid-template-columns:minmax(0,1fr);align-content:safe center;gap:clamp(10px,2vh,20px)}
-#s12 .copy h2{font-size:clamp(2rem,4.7vw,4.65rem);text-wrap:pretty}
-#s12 .art{width:100%;rotate:none;padding:clamp(10px,2vw,25px);border-radius:22px;background:#edeaf8}
-#s12 .parallel{width:100%;rotate:none;--rail-one:#784b24;--rail-two:#5e4884}
-#s12 .case-head{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));padding-block-end:10px;text-align:center}
-#s12 .case{display:grid;justify-items:center;align-content:start;gap:5px;padding:0 8px;font-size:clamp(.96rem,1.75vw,1.65rem);font-weight:650;line-height:1.2}
-#s12 .case svg{height:clamp(31px,5vh,46px);width:auto}
-#s12 .levels{list-style:none;counter-reset:level;padding:0;margin:0}
-#s12 .levels li{counter-increment:level;position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto 20px;justify-items:center;align-items:center;padding-block-start:7px}
-#s12 .levels li::after{content:"";position:absolute;inset:0 25%;background:linear-gradient(var(--rail-one),var(--rail-one)) left / 3px 100% no-repeat,linear-gradient(var(--rail-two),var(--rail-two)) right / 3px 100% no-repeat;z-index:-1}
-#s12 .levels li:last-child::after{inset-block-end:9px}
-#s12 .level-question{grid-column:1/-1;display:flex;gap:.55em;align-items:center;max-width:98%;padding:.28em .68em;border-radius:.45em;background:#f9f7fe;font-weight:650;font-size:clamp(.94rem,1.65vw,1.45rem);line-height:1.15}
-#s12 .level-question::before{content:counter(level);flex:none;display:grid;place-items:center;width:1.6em;height:1.6em;border-radius:50%;background:#514273;color:white}
-#s12 .rail{position:relative;grid-row:2;display:grid;width:100%;height:100%;place-items:center}
-#s12 .rail-one::before{content:"";position:absolute;inset-inline:50% 0;border-top:2px dashed #a59ab8}
-#s12 .rail-two::before{content:"";position:absolute;inset-inline:0 50%;border-top:2px dashed #a59ab8}
-#s12 .rail::after{content:"";position:relative;width:11px;height:11px;border:2px solid var(--rail-one);background:#ffd99f;border-radius:50%}
-#s12 .rail-two::after{border-color:var(--rail-two);background:#d7c8f3;border-radius:2px}
+Если же я спрашиваю, есть ли у красоты основания, которые не зависят от того, кто смотрит, это метафизическая сторона вопроса. Заметьте: то, что люди расходятся во вкусах, ещё не решает, есть ли объективные основания. Это два разных утверждения. Одно — о том, как люди судят. Другое — о том, есть ли в самих вещах что-то, что делает одни суждения вернее других.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 27"><a href="#s26">← Назад</a><span>27 / 31</span><a href="#s28">Далее →</a></nav>
+  </footer>
+</article><article id="s28" class="slide layout-text" aria-labelledby="title-28">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>28</span> Два основания</p>
+      <h2 id="title-28" tabindex="-1">Правило вывода или закон реальности?</h2></header>
+    
+    <div class="copy"><p class="lead">Один вопрос — по каким правилам заключение следует из посылок. Другой — выражают ли эти правила что-то об устройстве самой реальности.</p></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">С логикой я бы начал со стороны эпистемологии. В нашем курсе она нужна прежде всего там, где мы проверяем вывод: вправе ли мы утверждать это, если приняли такие посылки? Но можно спросить и о самих законах логики. Когда мы говорим, что одно утверждение не может быть одновременно истинным и ложным в одном и том же смысле, это правило для наших рассуждений или оно выражает что-то об устройстве самой реальности? Во втором случае мы уже задаём метафизический вопрос.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 28"><a href="#s27">← Назад</a><span>28 / 31</span><a href="#s29">Далее →</a></nav>
+  </footer>
+</article><article id="s29" class="slide layout-text" aria-labelledby="title-29">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>29</span> Два основания</p>
+      <h2 id="title-29" tabindex="-1">Тема та же. Вопрос меняется</h2></header>
+    
+    <div class="copy"><ul class="points"><li>Этика: как поступить? А что делает это обязанностью?</li><li>Эстетика: почему эта композиция выразительна? А от чего зависит выразительность?</li><li>Логика: следует ли вывод? А что говорит само правило о реальности?</li></ul></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">Вот почему я не ставлю этику, эстетику и логику в один ряд с двумя основными разделами. Можно весь разговор вести о красоте и при этом перейти от эпистемологии к метафизике. Тема осталась та же. Изменилось то, что мы хотим о ней понять.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 29"><a href="#s28">← Назад</a><span>29 / 31</span><a href="#s30">Далее →</a></nav>
+  </footer>
+</article><article id="s30" class="slide layout-text" aria-labelledby="title-30">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>30</span> Дальше</p>
+      <h2 id="title-30" tabindex="-1">К античной онтологии</h2></header>
+    
+    <div class="copy"><p class="lead">Дальше в курсе — античные попытки ответить на вопросы о том, что есть и как соотносятся единое и многое.</p></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">Куда идём дальше
+Базу эпистемологии мы уже потрогали. Теперь пойдём в онтологию и начнём с античности. Будем смотреть, что философы считали существующим, что принимали за основание мира и почему их устраивал именно такой ответ.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 30"><a href="#s29">← Назад</a><span>30 / 31</span><a href="#s31">Далее →</a></nav>
+  </footer>
+</article><article id="s31" class="slide layout-text" aria-labelledby="title-31">
+  <div class="slide-body">
+    <header class="slide-header"><p class="eyebrow"><span>31</span> Дальше</p>
+      <h2 id="title-31" tabindex="-1">Не принимать без оснований — не значит отрицать</h2></header>
+    
+    <div class="copy"><p class="lead">Догматизм закрывает вопрос слишком рано. Скептицизм проверяет основания: если тезис не доказан, это ещё не доказательство обратного.</p><ul class="points"><li>Что существует?</li><li>Как мы можем это знать?</li></ul></div>
+  </div>
+  <footer class="slide-foot"><details class="notes"><summary>Заметки к слайду</summary><div class="script">Тут нам пригодится различие между догматизмом и скептицизмом. Допустим, философ утверждает, что у всего существующего есть одно начало. Сначала надо понять, что именно он утверждает. А потом можно спросить, почему он считает, что вправе это утверждать. Скептик может поставить под вопрос достаточность его оснований, не предлагая взамен своё начало мира. Это ещё не значит, что он доказал обратное. Он спрашивает, можем ли мы сделать такой вывод из того, что у нас есть.
 
-#s13 .stage{grid-template-columns:minmax(0,1fr);align-content:safe center;gap:clamp(14px,3vh,28px)}
-#s13 .copy{max-width:none}
-#s13 .copy h2{font-size:clamp(2rem,4.65vw,4.4rem);text-wrap:pretty}
-#s13 .art{width:100%;justify-self:stretch;rotate:none;padding:clamp(10px,2vw,22px);background:#eff8f2;border-radius:22px}
-#s13 .notebook{box-sizing:border-box;width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(8px,1.4vw,16px);margin:0;padding:0;list-style:none;rotate:none}
-#s13 .notebook li{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:.64em;min-height:4.4em;padding:.55em .68em;background:#fff;border:1px solid #61736b;border-radius:11px;font-size:clamp(1rem,2vw,1.68rem);font-weight:600;line-height:1.15}
-#s13 .notebook-marker{display:grid;justify-items:center;align-content:center;gap:.18em;width:1.45em;align-self:stretch;border-inline-end:1px solid #92a69c;padding-inline-end:.42em;color:#3e5c50}
-#s13 .notebook-marker b{font-size:.72em}
-#s13 .notebook-marker span{font-size:1.14em;line-height:1}
-@media (max-width:620px){#s13 .notebook{grid-template-columns:minmax(0,1fr)} #s13 .notebook li{min-height:3.8em}}
+Эти два вопроса будем держать рядом и дальше, когда пойдём от античности к более поздним философам. Сначала попробуем понять, каким мыслитель считал мир. Потом посмотрим, почему он считал, что мир именно таков.</div></details>
+    <nav class="static-nav" aria-label="Листание слайда 31"><a href="#s30">← Назад</a><span>31 / 31</span></nav>
+  </footer>
+</article></main>
+  <nav class="toolbar" aria-label="Управление слайдами" hidden>
+    <button id="prev" type="button" aria-label="Предыдущий слайд">←</button>
+    <output id="counter" aria-live="polite" aria-atomic="true"></output>
+    <button id="next" type="button" aria-label="Следующий слайд">→</button>
+    <button id="presenter" type="button">Окно заметок</button>
+  </nav>
+  <p id="status" class="sr-only" role="status"></p>
+</div><script>(() => {
+  'use strict';
+  const slides = Array.from(document.querySelectorAll('#deck > .slide'));
+  if (!slides.length) return;
+  const chapters = Array.from(document.querySelectorAll('.chapters a'));
+  const toolbar = document.querySelector('.toolbar');
+  const prev = document.querySelector('#prev');
+  const next = document.querySelector('#next');
+  const counter = document.querySelector('#counter');
+  const presenter = document.querySelector('#presenter');
+  const status = document.querySelector('#status');
+  const number = n => String(n).padStart(2, '0');
+  let current = 0;
+  let popup;
+  let focusOnChange = false;
 
-#s14 .stage{grid-template-columns:minmax(0,1fr);align-content:safe center;gap:clamp(12px,2vh,24px)}
-#s14 .copy{grid-column:1;grid-row:1}
-#s14 .copy h2{font-size:clamp(2rem,4.15vw,4.3rem);text-wrap:pretty}
-#s14 .art{grid-column:1;grid-row:2;width:100%;rotate:none;gap:0;padding:0;overflow:hidden;border-radius:22px;background:#212743;color:#f9f4e9}
-#s14 .art .drawn{rotate:none;width:min(100%, 53vh, 660px)}
-#s14 .drawn svg{width:100%;max-block-size:none}
-#s14 .sky-questions{position:relative;width:100%;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;padding:0;margin:0 0 clamp(10px,2vh,20px);list-style:none;font-size:clamp(.96rem,1.8vw,1.6rem);line-height:1.22}
-#s14 .sky-questions li{padding:.52em .65em 0;border-top:1px solid #92a8d7}
-#s14 .sky-questions li+li{border-inline-start:1px solid #92a8d7}
-#s14 .art .sky-caveat{width:100%;margin:0;padding:.55em .75em;rotate:none;background:#fdd699;color:#212743;text-align:center;font-size:clamp(1.03rem,2.1vw,1.78rem);font-weight:750;line-height:1.15}
-@media (min-width:901px){
-  #s14 .stage{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px)}
-  #s14 .art{grid-column:2;grid-row:1}
-  #s14 .art .drawn{width:min(100%, 520px)}
-}
-
-</style>
-</head><body>
-<header class="course-return"><a href="../index.html">К программе</a></header>
-<a class="skip" href="#deck">К слайдам</a>
-<main id="deck" class="deck" aria-label="Лекция 3. Онтология, эпистемология, этика и эстетика" tabindex="0"><article id="s1" class="slide cover violet has-art" data-part="1" data-title="Лекция 3. Онтология, эпистемология, этика и эстетика" tabindex="-1" aria-label="Слайд 1: Лекция 3. Онтология, эпистемология, этика и эстетика">
-<div class="frame"><div class="eyebrow">Лекция / Философия / 25:00</div><div class="stage"><div class="copy"><h1>Лекция 3. Онтология, эпистемология, этика и эстетика</h1><p><strong>Лекция 3. Онтология, эпистемология, этика и эстетика</strong></p><p>Что нам дано в опыте? Как мы делаем выводы? <strong>Что, по нашим выводам, устроено так в мире — и чем это обосновано?</strong></p></div><div class="art"><ol class="bb-route" aria-label="От опыта в первой лекции и вывода во второй — к вопросам о мире и обосновании в третьей">
-<li><span>Лекция 1</span><strong>Опыт</strong></li>
-<li><span>Лекция 2</span><strong>Вывод</strong></li>
-<li><span>Лекция 3</span><strong>Мир<br> и основания</strong></li>
-</ol></div>
-</div>
-<footer class="folio"><span class="stamp" aria-hidden="true">01 <span>/</span> 14</span><noscript><nav class="plain-nav" aria-label="Листание"><a href="#s2" aria-label="Следующий слайд">→</a></nav></noscript><details class="inline-notes"><summary>Заметки к слайду</summary><div class="note-text"><p>Хронометраж: 00:00–01:30; речь и переход — 01:10, пауза — 00:20. План всей лекции: 14 слайдов, 25 минут.</p><p>В первой лекции мы упражнялись в рефлексии: обращали внимание на то, как переживается опыт. Квалиа — это то, как ощущается, например, красный цвет. Различие между феноменом и ноуменом помогло поставить вопрос: одно ли и то же вещь, как она нам дана, и вещь, мыслимая сама по себе? Во второй лекции мы перешли от эмпирических данных к логике вывода и вопросу о причинности. Античные скептики напомнили: не всякая уверенность оправдана. Сегодня разведём два вопроса, которые эти темы подготовили: что мы утверждаем о мире и почему вправе так считать? Дальше сменим ракурс: спросим, как оценивать поступки и как судить об искусстве.</p><p>[Пауза · 00:20] «Мне сейчас кажется, что яблоко красное» — это прежде всего сообщение о моём опыте или об устройстве мира? Дайте время подумать и выслушайте один ответ.</p><p>Проверка и переход: прежде всего об опыте; теперь посмотрим, как от опыта переходят к утверждению о мире.</p></div></details></footer></div></article>
-<article id="s2" class="slide right cream has-art" data-part="1" data-title="2. Наблюдение, вывод и утверждение" tabindex="-1" aria-label="Слайд 2: 2. Наблюдение, вывод и утверждение">
-<div class="frame"><div class="eyebrow">Часть 01 / Вход</div><div class="stage"><div class="copy"><h2>2. Наблюдение, вывод и утверждение</h2><p><strong>Наблюдение:</strong> асфальт мокрый.</p><p><strong>Вывод:</strong> от мокрого асфальта — к дождю как возможной причине.</p><p><strong>Утверждение для проверки:</strong> здесь недавно шёл дождь.</p></div><div class="art"><div class="drawn">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 370" role="img" aria-label="От наблюдаемой лужи через рассуждение к гипотезе о дожде; от рассуждения есть ветка к другой причине">
-<defs><clipPath id="bb-s2-road"><rect x="26" y="22" width="226" height="82" rx="8"/></clipPath></defs>
-<rect width="448" height="370" rx="26" fill="#e6f4ee"/>
-<g stroke="#214b41" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-<path d="M139 140v27m-6-6 6 6 6-6M139 233v54m-6-6 6 6 6-6" fill="none"/>
-<path d="M234 204h30q17 0 17 20v27h12m-6-6 6 6-6 6" fill="none" stroke-dasharray="4 5"/>
-<rect x="17" y="13" width="244" height="126" rx="15" fill="#fff"/>
-<rect x="17" y="173" width="218" height="60" rx="15" fill="#d0eae0"/>
-<rect x="17" y="293" width="244" height="63" rx="15" fill="#fff" stroke-dasharray="6 5"/>
-<rect x="297" y="222" width="137" height="59" rx="13" fill="#f6fbf8" stroke-dasharray="4 4"/>
-<path d="M275 325h72m-55 7h34" stroke="#56857b" opacity=".4" aria-hidden="true"/>
-</g>
-<image href="course-photo-assets/47fb3d591c7d15d237fd907a2a9be85612be0c38cd59005da492a4a0ed58db7e/wet-asphalt-sprinkler.webp" x="26" y="22" width="226" height="82" preserveAspectRatio="xMidYMid slice" clip-path="url(#bb-s2-road)" aria-label="Лужа на асфальте у бордюра; источник воды за кадром."/>
-<g fill="#193b34" text-anchor="middle" font-size="20" font-weight="700">
-<text x="139" y="128">Что заметили</text>
-<text x="126" y="210">Как пришли к мысли</text>
-<text x="139" y="331">Что могло быть</text>
-<text x="366" y="246" font-size="19">А если <tspan x="366" dy="23">поливалка?</tspan></text>
-</g></svg></div></div>
-</div>
-<footer class="folio"><span class="stamp" aria-hidden="true">02 <span>/</span> 14</span><noscript><nav class="plain-nav" aria-label="Листание"><a href="#s1" aria-label="Предыдущий слайд">←</a> <a href="#s3" aria-label="Следующий слайд">→</a></nav></noscript><details class="inline-notes"><summary>Заметки к слайду</summary><div class="note-text"><p>Хронометраж: 01:30–03:00; речь и переход — 01:10, пауза — 00:20.</p><p>Возьмём знакомый со второй лекции мокрый асфальт. Укажите на три части рисунка. Слева — то, что мы заметили, и можем описать словами. В центре — не ещё одна картинка с улицы, а ход мысли: дождь мочит асфальт, поэтому дождь мог быть причиной. Справа — проверяемая версия о том, что произошло: «Здесь недавно шёл дождь». Это содержание заключения, а не само рассуждение. Заметьте: «Асфальт мокрый» тоже утверждение о мире, но здесь оно играет роль сообщения о наблюдении. Нам важно различать роли, а не делить все предложения на три непересекающихся класса.</p><p>[Пауза · 00:20] Если асфальт намочила поливалка и дождя не было, что остаётся верным и что приходится отбросить? Дайте время подумать и возьмите один ответ.</p><p>Проверка и переход: асфальт остаётся мокрым, а версия о дожде отпадает; ход мысли мог подсказать версию, но не гарантировал её. Теперь зададим более общий вопрос: что вообще существует?</p></div><p class="photo-credit"><a href="course-photo-assets/47fb3d591c7d15d237fd907a2a9be85612be0c38cd59005da492a4a0ed58db7e/credits.html#wet-asphalt-sprinkler">Источник фотографии</a></p></details></footer></div></article>
-<article id="s3" class="slide left mint has-art" data-part="2" data-title="3. Онтология: что существует и каким образом?" tabindex="-1" aria-label="Слайд 3: 3. Онтология: что существует и каким образом?">
-<div class="frame"><div class="eyebrow">Часть 02 / Основания</div><div class="stage"><div class="copy"><h2>3. Онтология: что существует и каким образом?</h2><p><strong>Онтология:</strong> что существует и каким образом?</p><p>Она пересекается с <strong>метафизикой</strong>. Та спрашивает также о природе причинности, времени и возможности.</p></div><div class="art"><div class="drawn">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 320" role="img" aria-label="Онтология и метафизика показаны как пересекающиеся области; в общей части вопрос о существовании, справа примеры других тем метафизики">
-<ellipse cx="171" cy="135" rx="153" ry="109" fill="#bce4d5" stroke="#315950" stroke-opacity=".52" stroke-width="1.5"/>
-<ellipse cx="272" cy="184" rx="169" ry="124" fill="#cbb6ee" fill-opacity=".65" stroke="#594377" stroke-opacity=".52" stroke-width="1.5"/>
-<g fill="#302742" font-size="22" font-weight="700" text-anchor="middle">
-<text x="121" y="71">Онтология</text>
-<text x="213" y="144" font-size="25">Что</text>
-<text x="213" y="175" font-size="25">существует?</text>
-<text x="340" y="209">Метафизика</text>
-</g>
-<path d="M280 219h120" stroke="#594377" opacity=".42"/>
-<g fill="#302742" text-anchor="middle" font-size="19">
-<text x="340" y="241">причинность</text>
-<text x="340" y="264">время</text>
-<text x="340" y="287">возможность</text>
-</g>
-</svg></div></div>
-</div>
-<footer class="folio"><span class="stamp" aria-hidden="true">03 <span>/</span> 14</span><noscript><nav class="plain-nav" aria-label="Листание"><a href="#s2" aria-label="Предыдущий слайд">←</a> <a href="#s4" aria-label="Следующий слайд">→</a></nav></noscript><details class="inline-notes"><summary>Заметки к слайду</summary><div class="note-text"><p>Хронометраж: 03:00–04:30; речь и переход — 01:10, пауза — 00:20.</p><p>Онтология спрашивает не только, есть ли что-то, но и в каком смысле оно существует. Сравните яблоко и его цвет. Яблоко можно положить на стол. Цвет нельзя положить рядом с ним тем же способом. Это не доказывает, что цвета не существует: возможно, вопрос в том, как он существует. Покажите пересечение на схеме. Вопросы о существовании входят в круг вопросов метафизики; многие авторы считают онтологию её частью, а границу проводят по-разному. У метафизики есть и другие вопросы: в чём состоит связь причины и следствия, что такое время, чем возможное отличается от действительного. Овалы помогают различить темы, а не раз и навсегда провести границу.</p><p>[Пауза · 00:20] «Существуют ли числа так же, как яблоки?» Здесь спрашивают о способе существования или о том, чем проверить ответ? Выслушайте одну формулировку.</p><p>Проверка и переход: о способе существования; вопрос об основаниях ответа — следующий.</p></div></details></footer></div></article>
-<article id="s4" class="slide right yellow has-art" data-part="2" data-title="4. Эпистемология: чем обоснован ответ?" tabindex="-1" aria-label="Слайд 4: 4. Эпистемология: чем обоснован ответ?">
-<div class="frame"><div class="eyebrow">Часть 02 / Основания</div><div class="stage"><div class="copy"><h2>4. Эпистемология: чем обоснован ответ?</h2><p><strong>Эпистемология:</strong> что обосновывает утверждение и где пределы того, что мы можем знать?</p><p>«Есть ли вещь?» ≠ «Как мы можем узнать, есть ли она?»</p></div><div class="art"><div class="drawn">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 316" role="img" aria-label="Одно утверждение о цвете яблока связано с двумя проверками: освещением и сравнением">
-<rect width="448" height="316" rx="26" fill="#e8f1fa"/>
-<g stroke="#2f4965" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-<path d="M224 133v26m0 0H113v42m111-42h111v42" fill="none"/>
-<rect x="100" y="15" width="248" height="118" rx="15" fill="#fff"/>
-<rect x="12" y="201" width="202" height="100" rx="15" fill="#d1e3f6"/>
-<rect x="234" y="201" width="202" height="100" rx="15" fill="#d1e3f6"/>
-<g aria-hidden="true">
-<path d="M223 47c-28-17-48 17-28 41q11 13 28 5 18 8 30-8c17-24-2-54-30-38Z" fill="#ca5150"/>
-<path d="M223 47q-1-11 7-19m-7 17q12-16 24-12-7 12-24 12Z" fill="#6f9956"/>
-<path d="M203 61q-5 7-2 14" fill="none" stroke="#fff" />
-</g>
-</g>
-<g fill="#253c55" text-anchor="middle">
-<text x="224" y="119" font-size="23" font-weight="700">Яблоко красное</text>
-<text x="113" y="232" font-size="22" font-weight="700">Освещение</text>
-<text x="113" y="258" font-size="19">Посмотреть <tspan x="113" dy="23">при дневном</tspan></text>
-<text x="335" y="232" font-size="22" font-weight="700">Сравнение</text>
-<text x="335" y="258" font-size="19">Сопоставить <tspan x="335" dy="23">с образцом</tspan></text>
-</g>
-</svg></div></div>
-</div>
-<footer class="folio"><span class="stamp" aria-hidden="true">04 <span>/</span> 14</span><noscript><nav class="plain-nav" aria-label="Листание"><a href="#s3" aria-label="Предыдущий слайд">←</a> <a href="#s5" aria-label="Следующий слайд">→</a></nav></noscript><details class="inline-notes"><summary>Заметки к слайду</summary><div class="note-text"><p>Хронометраж: 04:30–06:00; речь и переход — 01:10, пауза — 00:20.</p><p>Представьте яблоко на сцене под красной лампой. Мы говорим: «Оно красное». На чём держится ответ? Сейчас — на том, как яблоко выглядит при этом свете. Но в таком свете и светлое яблоко может выглядеть красным. При дневном освещении и в сравнении с образцом оснований будет больше. Эпистемология спрашивает, когда наблюдение, свидетельство или рассуждение дают право принять утверждение и где этот способ перестаёт быть надёжным. При этом вопрос о том, есть ли яблоко и какого оно цвета, не сводится к вопросу о нашей способности это узнать. Когда мы теряем возможность проверить цвет, мы теряем способ проверки, а не само яблоко.</p><p>[Пауза · 00:20] Что меняется, когда красную лампу выключают и включают белый свет: само яблоко или условия проверки? Дайте время назвать, что ещё может измениться.</p><p>Проверка и переход: меняются условия проверки и то, как яблоко выглядит; это не значит, что сменился плод. Возьмём теперь два яблока.</p></div><p class="photo-credit"><a href="course-photo-assets/47fb3d591c7d15d237fd907a2a9be85612be0c38cd59005da492a4a0ed58db7e/credits.html#apple-skins">Источник фотографии</a></p></details></footer></div></article>
-<article id="s5" class="slide left cream has-art" data-part="2" data-title="5. Два яблока и одна «краснота»?" tabindex="-1" aria-label="Слайд 5: 5. Два яблока и одна «краснота»?">
-<div class="frame"><div class="eyebrow">Часть 02 / Основания</div><div class="stage"><div class="copy"><h2>5. Два яблока и одна «краснота»?</h2><p>Перед нами <strong>два красных яблока</strong>.</p><p>Существует ли общее свойство «краснота» независимо от отдельных вещей?</p></div><div class="art pair-art"><figure class="apple-field">
-<img src="course-photo-assets/47fb3d591c7d15d237fd907a2a9be85612be0c38cd59005da492a4a0ed58db7e/apple-skins.webp" alt="Два красных яблока разной формы и оттенка лежат рядом." width="1200" height="1200" decoding="async">
-<figcaption><div class="apple-labels"><span>Это красное</span><span>И это красное</span></div>
-<svg class="apple-join" viewBox="0 0 100 28" preserveAspectRatio="none" aria-hidden="true"><path d="M25 0V9H75V0M50 9V24" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="4 4" vector-effect="non-scaling-stroke"/></svg>
-<div class="apple-question">Общее свойство?</div></figcaption></figure></div></div><footer class="folio"><span class="stamp" aria-hidden="true">05 <span>/</span> 14</span><noscript><nav class="plain-nav" aria-label="Листание"><a href="#s4" aria-label="Предыдущий слайд">←</a> <a href="#s6" aria-label="Следующий слайд">→</a></nav></noscript><details class="inline-notes"><summary>Заметки к слайду</summary><div class="note-text"><p>Хронометраж: 06:00–07:30; речь и переход — 01:10, пауза — 00:20.</p><p>Мы посмотрели на оба яблока при подходящем свете и назвали оба красными. Если я спрашиваю, почему мы вправе так их назвать, это вопрос об обосновании. Но можно спросить иначе: когда мы используем одно слово для двух вещей, существует ли одно общее свойство — «краснота» — независимо от отдельных вещей? Это уже вопрос о том, что существует и каким образом. Его называют вопросом об универсалиях, то есть об общих свойствах, которые могут приписываться разным вещам. Пунктир на схеме ставит вопрос, а не рисует красноту как третий предмет. Не решаем спор: одно слово или два похожих яблока сами по себе не дают ответа.</p><p>[Пауза · 00:20] Какой из двух вопросов решает проверка освещения: «Есть ли основания назвать яблоки красными?» или «Существует ли краснота независимо от отдельных вещей?» Попросите ответить и пояснить одним предложением.</p><p>Проверка и переход: проверка помогает с первым вопросом; второй остаётся открытым.</p></div><p class="photo-credit"><a href="course-photo-assets/47fb3d591c7d15d237fd907a2a9be85612be0c38cd59005da492a4a0ed58db7e/credits.html#apple-skins">Источник фотографии</a></p></details></footer></div></article>
-<article id="s6" class="slide right mint has-art" data-part="2" data-title="6. Гипотеза об устройстве мира — не её обоснование" tabindex="-1" aria-label="Слайд 6: 6. Гипотеза об устройстве мира — не её обоснование">
-<div class="frame"><div class="eyebrow">Часть 02 / Основания</div><div class="stage"><div class="copy"><h2>6. Гипотеза об устройстве мира — не её обоснование</h2><p><strong>Две гипотезы, а не установленные факты:</strong></p><ul><li>«Существуют только материальные вещи».</li><li>«Существуют числа независимо от нас».</li></ul><p>Что утверждается? Что могло бы это обосновать?</p></div><div class="art hypothesis-art"><table class="hypothesis-table">
-<thead><tr><th scope="col">Гипотеза</th><th scope="col">Вопрос к обоснованию</th></tr></thead>
-<tbody><tr><th scope="row"><strong>Только</strong> материальные вещи</th><td>Почему именно <strong>«только»?</strong></td></tr>
-<tr><th scope="row">Числа <strong>независимы от нас</strong></th><td>Что говорит <strong>за независимость?</strong></td></tr></tbody></table></div></div><footer class="folio"><span class="stamp" aria-hidden="true">06 <span>/</span> 14</span><noscript><nav class="plain-nav" aria-label="Листание"><a href="#s5" aria-label="Предыдущий слайд">←</a> <a href="#s7" aria-label="Следующий слайд">→</a></nav></noscript><details class="inline-notes"><summary>Заметки к слайду</summary><div class="note-text"><p>Хронометраж: 07:30–09:00; речь и переход — 01:10, пауза — 00:20.</p><p>Прочтите обе гипотезы. Первая ограничивает то, что существует, материальными вещами. То, что мы встречаем много материальных вещей, ещё не обосновывает слово «только». Вторая говорит не просто о том, что мы пользуемся числами, а о том, что их существование от нас не зависит. Умение считать само по себе этого не доказывает. Перед нами две онтологические гипотезы, ни одну из них мы здесь не установили. Обсуждать доводы за них — значит задавать вопрос об обосновании. При этом метафизика не сводится к утвердительным тезисам о существовании: она ставит и открытые вопросы, например о природе времени.</p><p>[Пауза · 00:20] «Мы умеем складывать числа» и «Числа существуют независимо от нас»: какая фраза — тезис о способе существования, а какая — наблюдение о наших практиках? Доказывает ли одно другое?</p><p>Проверка и переход: тезис — вторая фраза; первая сама по себе его не доказывает. Дальше сохраним привычку различать тезис и основания, даже когда сменится предмет разговора.</p></div></details></footer></div></article>
-<article id="s7" class="slide left violet has-art" data-part="3" data-title="7. Этика: как следует поступить?" tabindex="-1" aria-label="Слайд 7: 7. Этика: как следует поступить?">
-<div class="frame"><div class="eyebrow">Часть 03 / Этика</div><div class="stage"><div class="copy"><h2>7. Этика: как следует поступить?</h2><p>Вы обещали помочь соседке перенести коробки. На то же время друзья зовут в кино.</p><p><strong>Как следует поступить?</strong></p></div><div class="art conflict-art"><div class="drawn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 305" role="img" aria-label="На одно и то же время приходятся помощь с коробками и сеанс кино" font-family="system-ui,sans-serif">
-<rect x="236" y="5" width="88" height="100" rx="44" fill="#fff8ec"/>
-<path d="M145 174V151C145 89 280 117 280 64C280 117 415 89 415 151V174" fill="none" stroke="#645076" stroke-width="4" stroke-linecap="round"/>
-<circle cx="280" cy="55" r="34" fill="#fff8ec" stroke="#48365f" stroke-width="4"/><path d="M280 35v21h16" fill="none" stroke="#48365f" stroke-width="4" stroke-linecap="round"/>
-<g transform="translate(0 47)"><g stroke='#72523d' stroke-width='3' stroke-linejoin='round'><path d='M79 175h132v54H79z' fill='#f4c783'/><path d='M105 134h80v41h-80z' fill='#ffe0a8'/><path d='M136 134h18v41h-18zm-4 41h26v54h-26z' fill='#fff5e3'/></g><g transform='rotate(-9 415 201)' stroke='#56446c' stroke-width='3'><path d='M346 172h138v18a11 11 0 0 0 0 22v18H346v-18a11 11 0 0 0 0-22z' fill='#ded0f4'/><path d='M445 177v48' stroke-dasharray='4 5'/><path d='m387 186 4 9 10 1-7 7 2 10-9-5-9 5 2-10-7-7 10-1z' fill='#fffaf4'/></g><g fill='#46354a' font-size='27' font-weight='700' text-anchor='middle'><text x='145' y='251'>помощь</text><text x='415' y='251'>кино</text></g></g></svg></div></div></div><footer class="folio"><span class="stamp" aria-hidden="true">07 <span>/</span> 14</span><noscript><nav class="plain-nav" aria-label="Листание"><a href="#s6" aria-label="Предыдущий слайд">←</a> <a href="#s8" aria-label="Следующий слайд">→</a></nav></noscript><details class="inline-notes"><summary>Заметки к слайду</summary><div class="note-text"><p>Хронометраж: 09:00–11:00 (2:00).</p><p>09:00–09:40 · Мы разбирали, следует ли вывод из посылок. Теперь посмотрим, какие посылки появляются, когда вопрос не о том, что случилось, а о том, что делать. Вы обещали помочь соседке перенести коробки. Билеты в кино нашлись на тот же вечер. Можно отказаться от кино, попросить перенести помощь или найти замену и договориться с соседкой. Что из этого было бы правильно — и почему? Это вопрос этики первого порядка: мы оцениваем поступок.</p><p>09:40–10:00 · [Пауза 00:20] Назовите один довод за то, чтобы сдержать обещание. Изменилась бы ваша оценка, если бы соседка сама легко нашла другого помощника?</p><p>10:00–11:00 · Соберите два ответа. Один может опираться на доверие: на обещание уже рассчитывают. Другой — на то, какой ущерб принесёт отказ; тогда наличие замены может иметь значение. Можно ещё спросить: достаточно ли найти замену или надо получить согласие соседки? Мы не просто выясняем, кто придёт и сколько коробок, и не спрашиваем, какое занятие приятнее. Мы выясняем, как следует поступить и какие соображения имеют моральный вес. Теперь на шаг отступим от самого решения: что делает такую оценку верной и как её обосновать?</p></div><p class="photo-credit"><a href="course-photo-assets/47fb3d591c7d15d237fd907a2a9be85612be0c38cd59005da492a4a0ed58db7e/credits.html#boxes-at-door">Источник фотографии</a></p></details></footer></div></article>
-<article id="s8" class="slide right cream has-art" data-part="3" data-title="8. Этика: что стоит за оценкой?" tabindex="-1" aria-label="Слайд 8: 8. Этика: что стоит за оценкой?">
-<div class="frame"><div class="eyebrow">Часть 03 / Этика</div><div class="stage"><div class="copy"><h2>8. Этика: что стоит за оценкой?</h2></div><div class="art ethics-art"><figure class="ethics-figure">
-<div class="promise"><span>обещание</span><p>«Нарушить это обещание было бы неправильно».</p></div>
-<svg class="lenses" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 150" preserveAspectRatio="none" aria-hidden="true"><path d="M276 15C240-2 111 0 72 47S59 116 104 130M324 15C360-2 489 0 528 47S541 116 496 130" fill="none" stroke="#6b548e" stroke-width="3" vector-effect="non-scaling-stroke"/><path d="M95 121l-25 24m435-24 25 24" fill="none" stroke="#6b548e" stroke-width="5" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
-<ul><li><strong class="lens-label">Что есть?</strong>Есть ли моральные факты независимо от оценок?</li><li><strong class="lens-label">Как обосновать?</strong>Что обосновывает моральную оценку?</li></ul></figure></div></div><footer class="folio"><span class="stamp" aria-hidden="true">08 <span>/</span> 14</span><noscript><nav class="plain-nav" aria-label="Листание"><a href="#s7" aria-label="Предыдущий слайд">←</a> <a href="#s9" aria-label="Следующий слайд">→</a></nav></noscript><details class="inline-notes"><summary>Заметки к слайду</summary><div class="note-text"><p>Хронометраж: 11:00–13:00 (2:00).</p><p>11:00–11:50 · Утверждать, что в этом случае надо сдержать обещание, и объяснять почему — задача нормативной этики. Метаэтика задаёт другой вопрос: что вообще мы утверждаем, когда говорим «неправильно»? Он выводит на два основания. Первое — онтологическое: есть ли моральные факты независимо от того, как мы их оцениваем? Например, могла бы вся компания одобрить нарушение обещания и всё же ошибаться? Второе — эпистемологическое: каким способом мы можем обосновать моральную оценку? Достаточно ли согласия, или нужно проверять доводы, искать контрпримеры и показывать, почему аналогичные случаи заслуживают сходной оценки?</p><p>11:50–12:10 · [Пауза 00:20] Вопрос «Почему именно это обещание следует выполнить?» и вопрос «Что вообще делает моральное суждение обоснованным?» — это один и тот же вопрос? В чём разница?</p><p>12:10–13:00 · В первом случае ищем довод для решения; во втором — спрашиваем о статусе и силе моральных доводов вообще. Поэтому на карте после онтологии и эпистемологии удобно обсуждать этику: обе группы вопросов возникают, когда мы пытаемся понять ценности. Но этика не подраздел этих дисциплин: у неё есть свой вопрос «как следует поступить?». И разбор конкретных последствий сам по себе не заменяет морального довода. Посмотрим, где именно он нужен.</p></div></details></footer></div></article>
-<article id="s9" class="slide left orange has-art" data-part="3" data-title="9. Факт не даёт «следует» сам по себе" tabindex="-1" aria-label="Слайд 9: 9. Факт не даёт «следует» сам по себе">
-<div class="frame"><div class="eyebrow">Часть 03 / Этика</div><div class="stage"><div class="copy"><h2>9. Факт не даёт «следует» сам по себе</h2><p>Все остальные придут на встречу позже.<br>«Значит, и нам следует прийти позже»?</p><p>Какой посылки не хватает?</p></div><div class="art"><div class="drawn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 320" role="img" aria-label="Между берегами «так будет» и «так следует» не хватает участка моста">
-  <rect width="500" height="320" rx="22" fill="#e5f2f5"/>
-  <path d="M0 212h112q53 0 82 108H22Q0 320 0 298zm500 0H388q-53 0-82 108h172q22 0 22-22z" fill="#afe0cb"/>
-  <path d="M198 274q12-6 24 0t24 0m8 20q12-6 24 0t24 0" fill="none" stroke="#548ba4" stroke-width="3" stroke-linecap="round"/>
-  <g stroke="#394060" stroke-width="4" stroke-linejoin="round">
-    <path d="M30 137h146v33H30z" fill="#d1c3ef"/>
-    <path d="M324 137h146v33H324z" fill="#ffdb9f"/>
-    <path d="M55 170v42m78-42v48m234-48v48m78-48v42" fill="none"/>
-  </g>
-  <g fill="#394060" text-anchor="middle" font-weight="700">
-    <text x="103" y="106" font-size="26">так будет</text>
-    <text x="397" y="106" font-size="26">так следует</text>
-    <text x="250" y="172" font-size="58">?</text>
-  </g>
-</svg></div></div></div>
-
-<footer class="folio"><span class="stamp" aria-hidden="true">09 <span>/</span> 14</span><noscript><nav class="plain-nav" aria-label="Листание"><a href="#s8" aria-label="Предыдущий слайд">←</a> <a href="#s10" aria-label="Следующий слайд">→</a></nav></noscript><details class="inline-notes"><summary>Заметки к слайду</summary><div class="note-text"><p>Хронометраж: 13:00–15:00 (2:00).</p><p>13:00–13:35 · Прочитайте вывод, не добавляя ничего от себя. Посылка описывает, что сделают другие. Заключение говорит, что следует сделать нам. Может ли описание быть верным, а совет — плохим? Представьте, что у нас ключ от помещения и мы отвечаем за то, чтобы открыть его вовремя. Все остальные всё равно придут позже, но нам может быть нужно прийти к началу. Факт остался тем же.</p><p>13:35–13:55 · [Пауза 00:20] Сформулируйте правило, которое сделало бы этот переход логически корректным.</p><p>13:55–15:00 · Возможная дополнительная посылка: «Если все остальные придут на встречу позже, то и нам следует прийти позже». С ней заключение следует: условие правила выполнено. Но мы исправили форму вывода, а не доказали, что правило верно. Случай с ключом даёт повод спорить с самим правилом. Можно предложить другое, более узкое правило, но тогда может понадобиться проверить новые факты. Описательный факт сам по себе не влечёт нормативного заключения; это не значит, что факты не важны. Без сведений о времени прихода, ключе и договорённостях трудно понять, какое правило применимо и что вообще поставлено на карту. Такой же вопрос о переходе от описания к оценке возникнет, когда мы посмотрим на произведение.</p></div></details></footer></div></article>
-<article id="s10" class="slide right yellow has-art" data-part="4" data-title="10. Эстетика: нравится или удачно сделано?" tabindex="-1" aria-label="Слайд 10: 10. Эстетика: нравится или удачно сделано?">
-<div class="frame"><div class="eyebrow">Часть 04 / Эстетика</div><div class="stage"><div class="copy"><h2>10. Эстетика: нравится или удачно сделано?</h2><p>Два плаката к одному тревожному фильму.</p><p>«Мне больше нравится А».<br>«Б сильнее передаёт тревогу».</p><p><strong>Могут ли обе фразы быть верны?</strong></p></div><div class="art"><div class="poster-pair">
-  <figure class="poster">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 212 212" role="img" aria-label="Плакат А: светлый ровный коридор с дверью по центру">
-      <rect width="212" height="212" fill="#cce9d8"/>
-      <path d="M0 0l93.5 74h25L212 0M0 212l93.5-114h25L212 212m-106-28v-25m0-14v-18" fill="none" stroke="#4d8178" stroke-width="3" stroke-linejoin="round"/>
-      <rect x="93.5" y="74" width="25" height="34" fill="#fff7e9" stroke="#395a59" stroke-width="3"/>
-    </svg><figcaption>А</figcaption>
-  </figure>
-  <figure class="poster"><img src="course-photo-assets/47fb3d591c7d15d237fd907a2a9be85612be0c38cd59005da492a4a0ed58db7e/off-centre-corridor.webp" alt="Тёмный коридор с дверью у края кадра и полосой света на полу." width="1200" height="1200" decoding="async"><figcaption>Б</figcaption></figure>
-</div></div></div>
-
-<footer class="folio"><span class="stamp" aria-hidden="true">10 <span>/</span> 14</span><noscript><nav class="plain-nav" aria-label="Листание"><a href="#s9" aria-label="Предыдущий слайд">←</a> <a href="#s11" aria-label="Следующий слайд">→</a></nav></noscript><details class="inline-notes"><summary>Заметки к слайду</summary><div class="note-text"><p>Хронометраж: 15:00–17:00 (2:00).</p><p>15:00–15:40 · Покажите два эскиза к одному фильму: героиня ночью слышит шаги в пустом коридоре. Это не конкурс красоты. Можно выбрать А для своей стены, потому что его свет и симметрия успокаивают. И в то же время счесть Б более удачным плакатом для этого фильма. Второе суждение не просто сообщает, что понравилось: оно оценивает, как образ работает в определённом контексте. Впрочем, мрачнее не автоматически значит выразительнее. У спокойного, почти пустого коридора тоже может быть тревожный эффект.</p><p>15:40–16:00 · [Пауза 00:20] Что именно на одном из плакатов усиливает или ослабляет тревогу? Покажите деталь, а не только назовите свой выбор.</p><p>16:00–17:00 · Возьмите два ответа. Например, в Б полоска света притягивает взгляд к двери, но большая часть комнаты остаётся непонятной. В А строгая симметрия может успокаивать, а может наводить на мысль, что за внешним порядком что-то скрыто. Если наши оценки расходятся, можно сравнить, какая интерпретация лучше объясняет детали и соответствует задаче. Это эстетический вопрос первого порядка: насколько удачно произведение создаёт эффект? Он не совпадает ни с отчётом о личном вкусе, ни с перечнем того, что видно на картинке. Что же делает эстетический довод убедительным?</p></div><p class="photo-credit"><a href="course-photo-assets/47fb3d591c7d15d237fd907a2a9be85612be0c38cd59005da492a4a0ed58db7e/credits.html#off-centre-corridor">Источник фотографии</a></p></details></footer></div></article>
-<article id="s11" class="slide left cream has-art" data-part="4" data-title="11. Эстетика: где ценность и как её обсуждать?" tabindex="-1" aria-label="Слайд 11: 11. Эстетика: где ценность и как её обсуждать?">
-<div class="frame"><div class="eyebrow">Часть 04 / Эстетика</div><div class="stage"><div class="copy"><h2>11. Эстетика: где ценность и как её обсуждать?</h2><p>Что делает плакат выразительным?</p><ul><li>Свойства самого плаката</li><li>Опыт зрителя</li><li>Нормы и практики жанра</li></ul><p>Что покажет сравнение?</p></div><div class="art"><div class="reading-frames">
-  <img src="course-photo-assets/47fb3d591c7d15d237fd907a2a9be85612be0c38cd59005da492a4a0ed58db7e/off-centre-corridor.webp" alt="Край двери и диагональная полоса света на полу коридора крупным планом." width="1200" height="1200" decoding="async">
-  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 390" role="img" aria-label="Три перекрывающиеся рамки показывают свойства плаката, зрительский опыт и жанровые практики вокруг одного образа">
-    <g stroke-width="3">
-      <rect x="7" y="13" width="329" height="238" rx="22" fill="#c8b6ec" fill-opacity=".54" stroke="#594580"/>
-      <rect x="177" y="39" width="316" height="254" rx="22" fill="#a8dccd" fill-opacity=".53" stroke="#2e645b"/>
-      <rect x="83" y="168" width="334" height="208" rx="22" fill="#ffcf8c" fill-opacity=".47" stroke="#825525"/>
-    </g>
-    <g text-anchor="middle" font-weight="700" font-size="26">
-      <text x="93" y="63" fill="#423368">свойства</text>
-      <text x="421" y="87" fill="#244f49">опыт</text>
-      <text x="250" y="346" fill="#694421">практики</text>
-    </g>
-  </svg>
-  <svg class="property-line" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 390" aria-hidden="true">
-    <path d="M94 75v51h43v136h-10m10-136h-10m10 11h13m-13 113h13" fill="none" stroke="#423368" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-  </svg>
-</div></div></div>
-
-<footer class="folio"><span class="stamp" aria-hidden="true">11 <span>/</span> 14</span><noscript><nav class="plain-nav" aria-label="Листание"><a href="#s10" aria-label="Предыдущий слайд">←</a> <a href="#s12" aria-label="Следующий слайд">→</a></nav></noscript><details class="inline-notes"><summary>Заметки к слайду</summary><div class="note-text"><p>Хронометраж: 17:00–19:00 (2:00).</p><p>17:00–17:50 · Снова два вопроса. Онтологический: в чем состоит выразительность — в устройстве изображения, в том, как оно переживается, в связи с практиками жанра? Это не готовые взаимоисключающие ответы. Наклон и контраст видны на плакате, но то, как мы их читаем, зависит и от опыта: зритель может распознать приём триллера, а может увидеть отсылку к знакомому штампу. Эпистемологический вопрос: как обосновать суждение о выразительности? Указать на детали, объяснить их роль, проверить объяснение сравнением с другим вариантом и выслушать возражение.</p><p>17:50–18:10 · [Пауза 00:20] Мысленно передвиньте освещённую дверь на плакате Б к центру, остальное оставьте прежним. Что изменится и что это сравнение поможет проверить?</p><p>18:10–19:00 · Соберите две версии. Если тревога уменьшилась, положение двери, возможно, вносило вклад в эффект. Если она сохранилась, присмотримся к контрасту, пустоте и наклону стен. Это проба довода, не эксперимент, который окончательно решает спор. Опрос может показать, сколько зрителей тревожатся, но ещё не устанавливает, удачно ли сделан плакат. Зависимость от опыта не означает произвола: мы можем указать на то, что видят и обсуждают другие, оговорить задачу плаката и уточнить критерий. Как и этика, эстетика пользуется фактами, но не сводится к их сбору.</p></div><p class="photo-credit"><a href="course-photo-assets/47fb3d591c7d15d237fd907a2a9be85612be0c38cd59005da492a4a0ed58db7e/credits.html#off-centre-corridor">Источник фотографии</a></p></details></footer></div></article>
-<article id="s12" class="slide right violet has-art" data-part="4" data-title="12. Две оценки — три уровня разговора" tabindex="-1" aria-label="Слайд 12: 12. Две оценки — три уровня разговора">
-<div class="frame"><div class="eyebrow">Часть 04 / Эстетика</div><div class="stage">
-<div class="copy"><h2>12. Две оценки — три уровня разговора</h2></div>
-<div class="art"><div class="parallel" role="group" aria-label="Две параллельные дорожки, от коробки и от плаката, проходят через три общих уровня вопросов">
-<div class="case-head"><div class="case"><svg aria-hidden="true" viewBox="0 0 56 46"><path d="M3 6h50v34H3z" fill="#ffd99f" stroke="#784b24" stroke-width="3"/><path d="M21 6h14v34H21z" fill="#fff2dc" stroke="#784b24" stroke-width="3"/></svg><span>«Следует помочь соседке, как обещали».</span></div><div class="case"><svg aria-hidden="true" viewBox="0 0 56 46"><rect x="12" y="2" width="32" height="42" rx="4" fill="#d7c8f3" stroke="#5e4884" stroke-width="3"/><path d="M15 5l22 7-3 16-19 13zm26 2-3 5-2 16 5 9z" fill="#5e4884"/><path d="M35 13h5l-3 15h-4z" fill="#ffcf89"/></svg><span>«Плакат Б удачно создаёт тревогу».</span></div></div>
-<ol class="levels" role="list">
-<li><span class="level-question">Что оцениваем?</span><span class="rail rail-one" aria-hidden="true"></span><span class="rail rail-two" aria-hidden="true"></span></li>
-<li><span class="level-question">Что предполагаем о ценностях?</span><span class="rail rail-one" aria-hidden="true"></span><span class="rail rail-two" aria-hidden="true"></span></li>
-<li><span class="level-question">Какие доводы поддерживают оценку?</span><span class="rail rail-one" aria-hidden="true"></span><span class="rail rail-two" aria-hidden="true"></span></li>
-</ol>
-</div></div>
-</div>
-<footer class="folio"><span class="stamp" aria-hidden="true">12 <span>/</span> 14</span><noscript><nav class="plain-nav" aria-label="Листание"><a href="#s11" aria-label="Предыдущий слайд">←</a> <a href="#s13" aria-label="Следующий слайд">→</a></nav></noscript><details class="inline-notes"><summary>Заметки к слайду</summary><div class="note-text"><p>Хронометраж: 19:00–21:00 (2:00).</p><p>19:00–19:35 · Прочитайте обе фразы. На первом уровне уточняем предмет оценки: не хорош ли человек вообще, а следует ли выполнить конкретное обещание; не хорош ли фильм, а создаёт ли плакат нужное ощущение. На втором — спрашиваем, что мы предполагаем о самой ценности. На третьем — каким доводом защищаем оценку. Принять оценку и договориться о её основаниях — не одно и то же.</p><p>19:35–19:55 · [Пауза 00:20] В паре выберите одну фразу. Назовите, что оценивается, одно возможное предположение о ценности и один довод. Не выдавайте довод за предположение.</p><p>19:55–21:00 · Возможный разбор: у обещания есть моральный вес не только потому, что его выполнение нравится окружающим; довод в этом случае — соседка на него рассчитывала. Выразительность плаката может зависеть от того, как зритель воспринимает форму; довод — в сравнении с симметричным А узкая полоска света и смещённая дверь Б оставляют источник опасности неясным. Этика и эстетика — самостоятельные области оценки: одна спрашивает о должном поступке, другая — например, о выразительности произведения. Они стоят после онтологии и эпистемологии не потому, что входят в них: любая позиция о ценностях заставляет спросить, что они собой представляют и как мы их узнаём или обосновываем. Эту схему перенесём на исторические примеры: какие оценки отстаивали философы, что они предполагали о ценностях и какие доводы считали убедительными?</p></div></details></footer></div></article>
-<article id="s13" class="slide stack mint has-art" data-part="5" data-title="13. К какой ветви относится вопрос?" tabindex="-1" aria-label="Слайд 13: 13. К какой ветви относится вопрос?">
-<div class="frame"><div class="eyebrow">Часть 05 / Практика</div><div class="stage">
-<div class="copy"><h2>13. К какой ветви относится вопрос?</h2><p>Распределите вопросы: <strong>онтология · эпистемология · этика · эстетика</strong>. Каждую ветвь используйте один раз.</p></div>
-<div class="art"><ol class="notebook" role="list">
-<li><span class="notebook-marker" aria-hidden="true"><b>1</b><span>?</span></span><span>Допустимо ли солгать, чтобы защитить друга?</span></li>
-<li><span class="notebook-marker" aria-hidden="true"><b>2</b><span>?</span></span><span>Что делает мелодию красивой?</span></li>
-<li><span class="notebook-marker" aria-hidden="true"><b>3</b><span>?</span></span><span>Существуют ли числа независимо от человеческого мышления?</span></li>
-<li><span class="notebook-marker" aria-hidden="true"><b>4</b><span>?</span></span><span>Каких оснований достаточно, чтобы считать убеждение знанием?</span></li>
-</ol></div>
-</div>
-<footer class="folio"><span class="stamp" aria-hidden="true">13 <span>/</span> 14</span><noscript><nav class="plain-nav" aria-label="Листание"><a href="#s12" aria-label="Предыдущий слайд">←</a> <a href="#s14" aria-label="Следующий слайд">→</a></nav></noscript><details class="inline-notes"><summary>Заметки к слайду</summary><div class="note-text"><p>Хронометраж: 21:00–23:00.</p><p>[21:00–21:20 · инструкция] Для каждого вопроса выберите ветвь. Смотрите не только на тему, но и на то, что именно в вопросе нужно выяснить. Каждую ветвь используйте один раз.</p><p>[21:20–22:00 · самостоятельная пауза] Запишите четыре ответа и подготовьте короткое обоснование одного из них.</p><p>[22:00–22:45 · обсуждение] Соберите ответы из зала. Ключ для ведущего: 1 — этика (допустимость поступка); 2 — эстетика (красота); 3 — онтология (существование); 4 — эпистемология (основания знания). Попросите объяснить разницу между третьим и четвёртым вопросами: выясняем ли мы, существует ли нечто, или спрашиваем, что даёт нам право утверждать, что мы это знаем?</p><p>[22:45–23:00 · переход] Эту же пару различений возьмём с собой в историю: что мы утверждаем о мире и на каком основании?</p></div></details></footer></div></article>
-<article id="s14" class="slide left yellow has-art" data-part="5" data-title="14. Космоцентризм: с каких вопросов начнём историю?" tabindex="-1" aria-label="Слайд 14: 14. Космоцентризм: с каких вопросов начнём историю?">
-<div class="frame"><div class="eyebrow">Часть 05 / Практика</div><div class="stage">
-<div class="copy"><h2>14. Космоцентризм: с каких вопросов начнём историю?</h2><p>Начинаем с раннегреческих вопросов о космосе — мире как целом.</p></div>
-<div class="art"><div class="drawn"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 190" role="img" aria-label="Условная дуга небосвода с двумя отметками, по одной для каждого вопроса">
-<path d="M28 158Q280 -105 532 158" fill="none" stroke="#92a8d7" stroke-width="5" stroke-linecap="round"/>
-<path d="M139 68V190M421 68V190" fill="none" stroke="#c7d1e9" stroke-width="2" stroke-dasharray="5 7"/>
-<circle cx="139" cy="67" r="12" fill="#fdd699" stroke="#212743" stroke-width="3"/>
-<path d="M421 52l15 15-15 15-15-15z" fill="#fdd699" stroke="#212743" stroke-width="3"/>
-</svg>
-<ul class="sky-questions" role="list"><li><strong>Как устроен космос?</strong></li><li><strong>На каком основании мы считаем, что он устроен именно так?</strong></li></ul>
-</div><p class="sky-caveat">Общая тема не означает общего учения.</p></div>
-</div>
-<footer class="folio"><span class="stamp" aria-hidden="true">14 <span>/</span> 14</span><noscript><nav class="plain-nav" aria-label="Листание"><a href="#s13" aria-label="Предыдущий слайд">←</a></nav></noscript><details class="inline-notes"><summary>Заметки к слайду</summary><div class="note-text"><p>Хронометраж: 23:00–25:00.</p><p>[23:00–23:35 · начало] Следующая лекция открывает историческую часть курса. «Космоцентризм» здесь — название темы, а не одной теории, которой придерживались все досократики. Нас интересует, какие вопросы раннегреческие мыслители задавали о мире как целом. Первый вопрос на слайде — о самом мире. Второй — о том, чем подкреплено предложенное объяснение. Иллюстрация условная, это не схема конкретного античного учения.</p><p>[23:35–24:15 · два ориентира] По сохранившимся свидетельствам, Анаксимандр связывал начало вещей с апейроном — беспредельным. Парменид же рассуждал о том, что значит говорить о сущем и почему сущее не может возникнуть. Это разные задачи, а не два варианта одного ответа. На следующей встрече будем отличать то, что мыслитель утверждает, от доводов, которые можно восстановить по дошедшим до нас текстам и свидетельствам.</p><p>[24:15–24:35 · вопрос залу] Если вам предложили объяснение устройства мира, что вы попросите привести в его пользу: наблюдение, рассуждение или и то и другое? Дайте короткую паузу и выслушайте один ответ.</p><p>[24:35–25:00 · завершение] Начнём историю не со списка имён, а с чтения разных ответов и разбора их оснований. Держите при себе два вопроса со слайда: они помогут не смешивать картину мира с аргументами в её пользу.</p></div><p class="photo-credit"><a href="course-photo-assets/47fb3d591c7d15d237fd907a2a9be85612be0c38cd59005da492a4a0ed58db7e/credits.html#night-sky-horizon">Источник фотографии</a></p></details></footer></div></article></main>
-<div class="bar"><div class="meter" aria-hidden="true"><i></i></div><nav class="chrome" aria-label="Навигация по лекции">
-<div class="chapters"><a href="#s1" data-part="1" aria-label="Часть 1: Вход, слайды 1–2"><span class="wide">01 · Вход</span><span class="short" aria-hidden="true">01</span></a><a href="#s3" data-part="2" aria-label="Часть 2: Основания, слайды 3–6"><span class="wide">02 · Основания</span><span class="short" aria-hidden="true">02</span></a><a href="#s7" data-part="3" aria-label="Часть 3: Этика, слайды 7–9"><span class="wide">03 · Этика</span><span class="short" aria-hidden="true">03</span></a><a href="#s10" data-part="4" aria-label="Часть 4: Эстетика, слайды 10–12"><span class="wide">04 · Эстетика</span><span class="short" aria-hidden="true">04</span></a><a href="#s13" data-part="5" aria-label="Часть 5: Практика, слайды 13–14"><span class="wide">05 · Практика</span><span class="short" aria-hidden="true">05</span></a></div>
-<div class="controls"><a href="#s1" data-step="-1" aria-label="Предыдущий слайд" aria-disabled="true">←</a><output id="count" aria-label="Номер слайда">01/14</output><a href="#s2" data-step="1" aria-label="Следующий слайд">→</a><button type="button" id="speaker" hidden>Заметки</button></div></nav></div>
-<main class="present" aria-label="Режим докладчика"><div class="present-controls"><button type="button" data-present-step="-1" aria-label="Предыдущий слайд">←</button><output class="present-count"></output><button type="button" data-present-step="1" aria-label="Следующий слайд">→</button></div><h1 class="present-title"></h1><div class="note-text"></div><p class="next-title"></p></main>
-<noscript><style>.controls{display:none}.chapters{width:100%;justify-content:space-between}</style></noscript>
-<script>
-(() => {
-'use strict';
-const $ = (s, root = document) => root.querySelector(s);
-const deck = $('.deck'), slides = [...deck.children], count = slides.length;
-const isPresenter = new URLSearchParams(location.search).get('view') === 'notes';
-const fromHash = () => {const m = /^#s(\d+)$/.exec(location.hash);return m && +m[1]>=1 && +m[1]<=count ? +m[1]-1 : 0;};
-let active = -1, popup = null, scrollTimer = null;
-const clamp = n => Math.max(0, Math.min(count - 1, n));
-const pretty = i => String(i + 1).padStart(2, '0');
-function setHash(i, write) {
-  const hash = '#s' + (i+1);
-  if (location.hash === hash) return;
-  try {history[write + 'State'](null, '', hash);} catch (_) {location.hash = hash;}
-}
-function send(win, action, index) {if (win && !win.closed) win.postMessage({source:'branches-lecture',action,index}, '*');}
-const show = (index, write) => {
-  index = clamp(index);
-  if (write) setHash(index, write);
-  if (index === active) return;
-  if (active >= 0) slides[active].classList.remove('is-active');
-  active = index;
-  const slide = slides[index], following = slides[index+1];
-  slide.classList.add('is-active');
-  if (isPresenter) {
-    $('.present-count').textContent = `${pretty(index)} / ${count}`;
-    $('.present-title').textContent = slide.dataset.title;
-    $('.present .note-text').replaceChildren(...[...$('.note-text',slide).childNodes].map(n=>n.cloneNode(true)));
-    $('.next-title').textContent = following ? 'Далее: ' + following.dataset.title : 'Последний слайд';
-    return;
+  function syncNotes() {
+    if (!popup || popup.closed) return;
+    try {
+      const slide = slides[current];
+      popup.document.querySelector('h1').textContent = slide.querySelector('h2').textContent;
+      popup.document.querySelector('.meta').textContent = `${number(current + 1)} / ${number(slides.length)} · ${slide.querySelector('.eyebrow').textContent.trim().replace(/^\d+\s*/, '')}`;
+      popup.document.querySelector('.script').textContent = slide.querySelector('.script').textContent;
+      popup.scrollTo(0, 0);
+    } catch (_) { popup = null; }
   }
-  const progress = `${pretty(index)}/${count}`;
-  $('#count').textContent = progress;
-  $('.meter').style.setProperty('--progress', `${(index+1)*100/count}%`);
-  for (const a of document.querySelectorAll('.chapters a')) {
-    if (a.dataset.part === slide.dataset.part) a.setAttribute('aria-current','true');
-    else a.removeAttribute('aria-current');
+
+  function render() {
+    const match = /^#s([1-9][0-9]*)$/.exec(location.hash);
+    current = match && Number(match[1]) <= slides.length ? Number(match[1]) - 1 : 0;
+    slides.forEach((slide, i) => { slide.hidden = i !== current; });
+    const activeChapter = chapters.filter(link => Number(link.hash.slice(2)) <= current + 1).pop();
+    chapters.forEach(link => {
+      if (link === activeChapter) link.setAttribute('aria-current', 'location');
+      else link.removeAttribute('aria-current');
+    });
+    const lostFocus = document.activeElement.closest('.slide[hidden]');
+    const endControl = (document.activeElement === prev && current === 0) || (document.activeElement === next && current === slides.length - 1);
+    counter.textContent = `${number(current + 1)} / ${number(slides.length)}`;
+    prev.disabled = current === 0;
+    next.disabled = current === slides.length - 1;
+    if (focusOnChange || lostFocus || endControl) slides[current].querySelector('h2').focus({preventScroll:true});
+    focusOnChange = false;
+    syncNotes();
   }
-  for (const a of document.querySelectorAll('[data-step]')) {
-    const next = clamp(index + Number(a.dataset.step));
-    a.href = '#s' + (next+1);
-    a.setAttribute('aria-disabled',String(next===index));
+
+  function go(index, focus = false) {
+    const target = Math.max(0, Math.min(slides.length - 1, index));
+    if (target === current) return;
+    focusOnChange = focus;
+    location.hash = slides[target].id;
+    window.scrollTo(0, 0);
   }
-  send(popup,'sync',index);
-};
-function go(index, {write='push', focus=false, sync=false} = {}) {
-  index = clamp(index);
-  if (isPresenter) {
-    if (!sync && write && window.opener && !window.opener.closed) send(window.opener,'go',index);
-    show(index,write);
-    return;
+
+  function keyboard(event) {
+    if (event.defaultPrevented || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey ||
+        event.target.closest('input,textarea,select,[contenteditable]')) return;
+    const targets = {ArrowLeft: current - 1, ArrowUp: current - 1, PageUp: current - 1,
+      ArrowRight: current + 1, ArrowDown: current + 1, PageDown: current + 1,
+      Home: 0, End: slides.length - 1};
+    if (!Object.hasOwn(targets, event.key)) return;
+    event.preventDefault();
+    go(targets[event.key], event.currentTarget === window);
   }
-  clearTimeout(scrollTimer);
-  deck.scrollTo({left:index*deck.clientWidth,top:0,behavior:'instant'});
-  show(index,write);
-  if (focus) slides[index].focus({preventScroll:true});
-}
-function alignFromHash() {go(fromHash(), {write:null});}
-window.addEventListener('hashchange',alignFromHash);
-window.addEventListener('popstate',alignFromHash);
-window.addEventListener('message', event => {
-  const data=event.data;
-  if (!data || data.source !== 'branches-lecture') return;
-  if (isPresenter && window.opener && event.source===window.opener && data.action==='sync' && Number.isInteger(data.index)) go(data.index,{write:'replace', sync:true,});
-  else if (!isPresenter && popup && event.source===popup) {
-    if (data.action==='ready') send(popup,'sync',active);
-    else if (data.action==='go' && Number.isInteger(data.index)) go(data.index);
-  }
-});
-window.addEventListener('keydown',e => {
-  if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey ||
-      e.target.closest?.('input,textarea,select,summary,[contenteditable]')) return;
-  let i;
-  if (e.key==='ArrowRight' || e.key==='PageDown') i=active+1;
-  else if (e.key==='ArrowLeft' || e.key==='PageUp') i=active-1;
-  else if (e.key==='Home') i=0;
-  else if (e.key==='End') i=count-1;
-  else return;
-  e.preventDefault();go(i,{focus:!isPresenter && !e.target.closest?.('.chrome')});
-});
-if (isPresenter) {
-  document.documentElement.classList.add('present-mode');
-  document.title='Заметки • '+document.title;
-  alignFromHash();
-  for (const b of document.querySelectorAll('[data-present-step]')) b.addEventListener('click',()=>go(active+Number(b.dataset.presentStep)));
-  if (window.opener) send(window.opener,'ready',active);
-  return;
-}
-let lastWidth = deck.clientWidth;
-window.addEventListener('resize',()=>{if(deck.clientWidth!==lastWidth){lastWidth=deck.clientWidth;go(active,{write:null});}});
-function syncScroll() {
-  if (!deck.clientWidth) return;
-  const i = clamp(Math.round(deck.scrollLeft / deck.clientWidth));
-  if (i!==active) show(i,'replace');
-}
-deck.addEventListener('scroll',()=>{clearTimeout(scrollTimer);scrollTimer=setTimeout(syncScroll,100);},{passive:true});
-deck.addEventListener('scrollend',()=>{clearTimeout(scrollTimer);syncScroll();});
-$('.chrome').addEventListener('click',e=>{
-  const link=e.target.closest('a');
-  if (!link || e.ctrlKey || e.shiftKey || e.metaKey || e.altKey) return;
-  e.preventDefault();
-  const target = link.hasAttribute('data-step') ? active+Number(link.dataset.step) : Number(link.hash.slice(2))-1;
-  go(target);
-});
-const speaker = $('#speaker');speaker.hidden=false;
-speaker.addEventListener('click',()=>{
-  const url=new URL(location.href);url.searchParams.set('view','notes');url.hash='#s'+(active+1);
-  if (popup && !popup.closed) {send(popup,'sync',active);popup.focus();return;}
-  popup=window.open(url.href,'branches-notes','popup,width=680,height=730');
-  if (!popup) {const details=$('.inline-notes',slides[active]);details.open=true;$('summary',details).focus();}
-});
-alignFromHash();
+
+  presenter.addEventListener('click', () => {
+    if (!popup || popup.closed) {
+      popup = window.open('', '_blank', 'popup,width=640,height=760');
+      if (!popup) {
+        const notes = slides[current].querySelector('.notes');
+        notes.open = true;
+        status.textContent = 'Не удалось открыть отдельное окно. Заметки открыты под слайдом.';
+        notes.querySelector('summary').focus();
+        return;
+      }
+      const doc = popup.document;
+      doc.documentElement.lang = 'ru';
+      doc.title = 'Заметки лектора';
+      doc.head.innerHTML = '<meta name="viewport" content="width=device-width,initial-scale=1"><style>body{margin:0;padding:clamp(1rem,5vw,3rem);background:#fffaf0;color:#242c28;font:1.125rem/1.65 system-ui,sans-serif}h1{font:700 2rem/1.15 Georgia,serif}.meta{color:#8b3b28}.script{white-space:pre-wrap;overflow-wrap:anywhere}</style>';
+      doc.body.innerHTML = '<main><p class="meta"></p><h1></h1><div class="script"></div></main>';
+      popup.addEventListener('keydown', keyboard);
+    }
+    syncNotes();
+    popup.focus();
+  });
+
+  prev.addEventListener('click', () => go(current - 1));
+  next.addEventListener('click', () => go(current + 1));
+  chapters.forEach(link => link.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return;
+    event.preventDefault();
+    go(Number(link.hash.slice(2)) - 1, true);
+  }));
+  window.addEventListener('hashchange', render);
+  window.addEventListener('keydown', keyboard);
+  render();
+  document.documentElement.classList.add('enhanced');
+  toolbar.hidden = false;
 })();
 </script></body></html>
